@@ -1,0 +1,92 @@
+[
+  {
+    "id": "overview",
+    "category": "Company Overview",
+    "source": "Aplica Corp 2027 Deck",
+    "content": "Aplica Technologies was founded in 2015 and is a leading Microsoft Cloud Solutions Provider (CSP) and Microsoft Dynamics partner serving the Middle East (GCC) and India markets, as well as Europe, plus international CRM and app projects in the UK, US, Canada, and Australia. The team has 40+ Microsoft Dynamics consultants with 300+ years of combined experience. Core strengths include automated testing (finance, supply chain, and project accounting workflows in Dynamics 365), ongoing post-go-live support, Dynamics 365 ERP/CRM/Power Platform expertise, and flexible on-site + offshore delivery."
+  },
+  {
+    "id": "d365_fo",
+    "category": "ERP - Enterprise",
+    "source": "Aplica Corp 2027 Deck – ERP Solutions",
+    "content": "Microsoft Dynamics 365 Finance & Operations (F&O) is built for large and complex global organizations. Core capabilities cover financial management (general ledger, budgeting, and reporting), supply chain management (procurement, warehousing, and inventory), and business operations (production, planning, and asset management). Aplica also covers Dynamics 365 Project Operations for service delivery management."
+  },
+  {
+    "id": "d365_bc",
+    "category": "ERP - Mid-Market",
+    "source": "Aplica Corp 2027 Deck – ERP Solutions",
+    "content": "Microsoft Dynamics 365 Business Central (BC) is an agile, all-in-one cloud ERP for growing and mid-sized businesses. Capabilities include financial management, fixed assets, project management, financial BI & reporting, HR, sales order management, procurement & purchase, inventory management, warehouse management, supply planning, production/manufacturing*, assembly management, service management*, relationship management, and workflow approvals. (*Full manufacturing and service management require the Premium plan.)"
+  },
+  {
+    "id": "d365_crm",
+    "category": "CRM & Customer Engagement",
+    "source": "Aplica Corp 2027 Deck – CRM Practice",
+    "content": "Aplica's dedicated CRM practice builds on Microsoft Dataverse with Dynamics 365 Customer Engagement: Sales (leads, opportunities, quoting to payment), Customer Service (omnichannel cases, service deadlines, Copilot assistance), Field Service (technician scheduling, work orders, mobile job updates), and Customer Insights (profiles, segmentation, tailored marketing). CRM clients and partner projects include Castolin Eutectic, Raven Housing Trust (UK, through 7d Experts), and Foodbuy Campus (US, through Virtusa). International app/CRM projects also include iJudicate (Canada, custom legal app in Power Apps) and MoreDent (Australia, customer service for a healthcare provider)."
+  },
+  {
+    "id": "einvoicing_overview",
+    "category": "Multi-Country E-Invoicing",
+    "source": "Aplica Corp 2027 Deck – Global Tax Compliance",
+    "content": "Aplica delivers automated, real-time digital invoice clearance directly from Dynamics 365 ERP (F&O and Business Central) to government tax portals. Capabilities include standardized XML & JSON generation, instant portal clearance (GST IRP, ZATCA, MyInvois, and FTA Peppol), cryptographic stamping (IRN, UUID, and QR embedding), and zero-touch reconciliation back into Dynamics 365. Outcomes include zero missed submissions, 100% audit-ready compliance, and multi-country mandate readiness across India, Saudi Arabia, UAE, and Malaysia."
+  },
+  {
+    "id": "einvoicing_india",
+    "category": "E-Invoicing - India",
+    "source": "Aplica Corp 2027 Deck – India GST IRP",
+    "content": "India GST IRP & E-Way Bill Integration connects Microsoft Dynamics 365 directly to India's Invoice Registration Portal (IRP). It supports instant IRN & QR generation with real-time GSTN validation, automated E-Way Bill sync for logistics compliance, and GSTR auto-sync with zero manual portal uploads. Clients include VerSe, Cothas Coffee, and SJS Enterprises."
+  },
+  {
+    "id": "einvoicing_ksa",
+    "category": "E-Invoicing - Saudi Arabia (KSA)",
+    "source": "Aplica Corp 2027 Deck – ZATCA Phase 2",
+    "content": "Fatoora ZATCA Phase 2 Integration connects Dynamics 365 to Saudi Arabia's Fatoora platform for real-time clearance and reporting. It generates signed XML invoices and QR codes, validates invoice data before submission, and archives invoices while tracking their status. Clients include Al Rubaiyat, Draeger Arabia, Al Jazeera, Raqtan, AGS, ArcelorMittal Arabia, GGG, and Wilo Group."
+  },
+  {
+    "id": "einvoicing_uae",
+    "category": "E-Invoicing - UAE",
+    "source": "Aplica Corp 2027 Deck – Peppol PINT AE",
+    "content": "Peppol PINT AE Integration connects Microsoft Dynamics 365 to the UAE centralized e-invoicing network using a Peppol-ready PINT AE framework: Five-Corner Model automated ASP exchange, built-in PINT AE mandatory field validation, and controlled D365 data residency reporting. Aplica has 15+ UAE e-invoicing implementations including Huda Beauty, Corodex Trading, IKK Group, Proserv, Hattan, Geekay, Wasl, Geap Group, Al Ain Forestry, Grant Thornton, Zaad Group, Salayel, Wilo Group, Ovarro, and Byrne Rental."
+  },
+  {
+    "id": "einvoicing_malaysia",
+    "category": "E-Invoicing - Malaysia",
+    "source": "Aplica Corp 2027 Deck – LHDN MyInvois",
+    "content": "LHDN MyInvois Integration connects Dynamics 365 to Malaysia's Inland Revenue Board (LHDN), which operates MyInvois, for validation. It checks the invoice format and tax identification number, retrieves the invoice identifier and QR code after validation, and posts validated invoices back to the Dynamics 365 ledger. Clients include Rina Malaysia and LC Waikiki."
+  },
+  {
+    "id": "ai_copilot",
+    "category": "Microsoft AI & Copilot",
+    "source": "Aplica Corp 2027 Deck – AI & Copilot",
+    "content": "Aplica configures Microsoft Copilot and Azure AI across Dynamics 365, Power Platform, and Microsoft 365. Services include Copilot in Dynamics 365 (finance, supply chain, and sales teams), AI use-case assessment, intelligent document processing with field extraction and approval routing, custom agents answering questions from ERP/CRM records, Responsible AI governance (defining data scope and access permissions), and user training."
+  },
+  {
+    "id": "cloud_hrms_devops",
+    "category": "Azure, HRMS, Licensing & DevOps",
+    "source": "Aplica Corp 2027 Deck – Cloud & HRMS",
+    "content": "Aplica provides Azure Integration Services (Logic Apps, API Management, Service Bus, Data Factory, Dual-Write & Dataverse, add-on connectors), Azure Infrastructure & landing zones (VPN/ExpressRoute, hybrid identity via Entra Connect, VMs/Hyper-V, disaster recovery, cloud governance), Microsoft CSP licensing & adoption (license selection, subscriptions, tenant management, role-based training, Centre of Excellence, change management), Azure DevOps ALM (source control for X++/Power Platform/web, CI/CD pipelines, environment management, automated regression testing, release planning), and HRMS/PAYAP payroll with Dynamics 365 Human Resources across Saudi Arabia, UAE, Qatar, Bahrain, Oman, and Kuwait (country payroll setup, monthly payroll checks, WPS & GOSI statutory reporting, HR administration, employee self-service, Dynamics 365 Finance ledger integration)."
+  },
+  {
+    "id": "lifecycle_services",
+    "category": "Lifecycle & Support Services",
+    "source": "Aplica Corp 2027 Deck – Service Offerings & Infra Services",
+    "content": "Aplica's lifecycle capabilities cover New Implementation (end-to-end Dynamics ERP & CRM rollouts), Code & Data Upgrade (cloud migrations from legacy AX/NAV), System Audit & Recovery (architecture diagnostics and re-implementation), Staffing & Training (certified specialists and role-based enablement), AMC & License Renewals (SLA-backed support and CSP licensing), and Infra Services (cloud landing zones, hybrid networks, and disaster recovery). Analytics & workplace offerings also include Power BI & Power Platform and Office 365 & SharePoint."
+  },
+  {
+    "id": "clients_industries",
+    "category": "Industries & Clients",
+    "source": "Aplica Corp 2027 Deck – Clients by Industry",
+    "content": "Key industries served: Manufacturing & Energy (Castolin Eutectic, Bahra Electric, SJS Enterprises, TVS Electronics, Cothas Coffee, Byrne Equipment Rental), Trade, Retail & F&B (Pure Gold, Gourmet Gulf, LALS Group), Real Estate & Rental (Seven Tides International, RAK Properties, AWJ Holding), Telecom & Media (Dentsu Aegis Network, VerSe Innovation), Logistics & Engineering (Maxx Logistics, Albaddad Holding), and Services & Institutions (Mindlance, LabourNet, IIHS, BASREC, NDSC). Regional presence spans India, UAE, KSA, Oman, Kuwait, Other GCC, Europe, and Malaysia."
+  },
+  {
+    "id": "contact_offices",
+    "category": "Offices & Contact",
+    "source": "Aplica Corp 2027 Deck – Regional Offices",
+    "content": "UAE Office (Middle East): APLICA Technologies Co LLC, Office No 401, R 308 Building, Bank Street, Khalid Bin Waleed Road, Al Mankool, Dubai, UAE. Mob: +971 50 4672080. India Office: APLICA Technologies (India) Pvt Ltd, 9th Avenue, No.14, 3rd Cross, NS Iyengar Street, Seshadripuram, Bangalore, India. Mob: +91 80 23361469 / 9845076008. Website: www.aplicatech.com."
+  },
+  {
+    "id": "guardrails",
+    "category": "Responsible AI Boundaries",
+    "source": "Policy",
+    "content": "This assistant only answers questions using approved Aplica Technologies information. It does not quote exact pricing, implementation timelines, license discounts, or provide formal legal/tax advice. For quotes, custom scoping, or compliance sign-off, direct the user to the enquiry form or sales@aplicatech.com."
+  }
+]

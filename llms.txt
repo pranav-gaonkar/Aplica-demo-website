@@ -1,0 +1,49 @@
+# Aplica Technologies
+
+> A Microsoft Cloud Solutions Provider (CSP) and Microsoft Dynamics partner founded in 2015, delivering Dynamics 365 ERP, CRM, Multi-Country E-Invoicing, Azure Cloud, AI & Copilot, DevOps/ALM, and GCC HRMS solutions across India, the Middle East (GCC), Europe, and international markets.
+
+Website: https://www.aplicatech.com
+
+## Company Snapshot
+- **Founded:** 2015
+- **Team:** 40+ Microsoft Dynamics consultants
+- **Experience:** 300+ years of combined experience
+- **Delivery:** Flexible on-site and offshore delivery with automated testing and ongoing post-go-live support
+- **Regions Served:** India, UAE, Saudi Arabia (KSA), Oman, Kuwait, Other GCC, Europe, Malaysia; international CRM/Power Apps projects in the UK, US, Canada, and Australia
+
+## Core Offerings
+- **Enterprise ERP — Dynamics 365 Finance & Operations (F&O):** Financial management (general ledger, budgeting, reporting), supply chain management (procurement, warehousing, inventory), business operations (production, planning, asset management), and Project Operations.
+- **Mid-Market ERP — Dynamics 365 Business Central (BC):** All-in-one cloud ERP covering finance, fixed assets, projects, BI & reporting, HR, sales, procurement, inventory, warehousing, supply planning, manufacturing (Premium plan), assembly, service management (Premium plan), CRM, and workflow approvals.
+- **CRM — Dynamics 365 Customer Engagement (Dataverse):** Sales, Customer Service (omnichannel, SLAs, Copilot), Field Service, and Customer Insights.
+- **Lifecycle & Support Services:** New implementations, legacy AX/NAV code & data upgrades, system audits & recovery, staffing & training, AMC & CSP license renewals, and managed infrastructure.
+- **Cloud, AI & Add-Ons:**
+  - **Microsoft AI & Copilot:** Copilot in Dynamics 365, use-case assessment, intelligent document processing, custom ERP/CRM agents, Responsible AI governance, and user training.
+  - **Azure Integration Services:** Logic Apps, API Management, Service Bus, Data Factory, Dual-Write & Dataverse, and add-on connectors.
+  - **Azure Infrastructure:** Landing zones, VPN/ExpressRoute networking, hybrid identity (Microsoft Entra Connect), VMs/Hyper-V, disaster recovery, and cloud governance.
+  - **Microsoft Licensing, CSP & Adoption:** Role-based licensing, CSP billing/renewals, tenant management, Centre of Excellence, training, and change management.
+  - **DevOps & ALM:** Source control (X++, Power Platform, web), CI/CD pipelines, environment management, automated regression testing, and release planning.
+  - **HRMS & Payroll:** PAYAP and Dynamics 365 Human Resources across Saudi Arabia, UAE, Qatar, Bahrain, Oman, and Kuwait (country payroll, WPS & GOSI statutory reporting, employee self-service, D365 Finance integration).
+  - **Analytics & Modern Workplace:** Power BI, Power Platform, Office 365, and SharePoint.
+
+## Multi-Country E-Invoicing (Dynamics 365)
+Automated real-time invoice clearance directly from Dynamics 365 F&O and Business Central with standardized XML/JSON generation, cryptographic stamping (IRN, UUID, QR codes), and zero-touch ledger reconciliation.
+- **India — GST IRP & E-Way Bill:** Real-time GSTN validation, IRN & QR generation, E-Way Bill sync, and GSTR auto-sync. Clients: VerSe, Cothas Coffee, SJS Enterprises.
+- **Saudi Arabia (KSA) — Fatoora ZATCA Phase 2:** Signed XML generation, QR codes, pre-submission validation, archiving, and status tracking. Clients: Al Rubaiyat, Draeger Arabia, Al Jazeera, Raqtan, AGS, ArcelorMittal Arabia, GGG, Wilo Group.
+- **UAE — Peppol PINT AE (15+ implementations):** Five-Corner Model automated ASP exchange, built-in PINT AE validation, and controlled D365 data residency. Clients include: Huda Beauty, Corodex Trading, IKK Group, Proserv, Hattan, Geekay, Wasl, Geap Group, Al Ain Forestry, Grant Thornton, Zaad Group, Salayel, Wilo Group, Ovarro, Byrne Rental.
+- **Malaysia — LHDN MyInvois:** Connector to Malaysia's Inland Revenue Board (LHDN, operator of MyInvois) for format/TIN validation, identifier & QR retrieval, and ledger posting. Clients: Rina Malaysia, LC Waikiki.
+
+## Notable Industries & International Projects
+- **Manufacturing & Energy:** Castolin Eutectic, Bahra Electric, SJS Enterprises, TVS Electronics, Cothas Coffee, Byrne Equipment Rental
+- **Trade, Retail & F&B:** Pure Gold, Gourmet Gulf, LALS Group
+- **Real Estate & Rental:** Seven Tides International, RAK Properties, AWJ Holding
+- **Telecom & Media:** Dentsu Aegis Network, VerSe Innovation
+- **Logistics & Engineering:** Maxx Logistics, Albaddad Holding
+- **Services & Institutions:** Mindlance, LabourNet, IIHS, BASREC, NDSC
+- **International CRM & Power Apps:** Raven Housing Trust (UK), Foodbuy Campus (US), iJudicate (Canada), MoreDent (Australia)
+
+## Regional Offices
+- **Middle East (Dubai, UAE):** APLICA Technologies Co LLC, Office No 401, R 308 Building, Bank Street, Khalid Bin Waleed Road, Al Mankool, Dubai, UAE | Mob: +971 50 4672080
+- **India (Bangalore):** APLICA Technologies (India) Pvt Ltd, 9th Avenue, No.14, 3rd Cross, NS Iyengar Street, Seshadripuram, Bangalore, India | Mob: +91 80 23361469 / 9845076008
+
+## Source
+Compiled from `Aplica Corp 2027 V3 Final.pptx`.

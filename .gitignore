@@ -1,0 +1,23 @@
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Runtime data
+leads.json
+rate_limit_state.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Dependencies & build output
+node_modules/
+dist/
+build/
+
+# OS / editor files
+.DS_Store
+Thumbs.db

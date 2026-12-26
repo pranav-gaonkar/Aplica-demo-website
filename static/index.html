@@ -1,0 +1,2574 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aplica Technologies | Microsoft Dynamics 365 &amp; Multi-Country E-Invoicing</title>
+    <meta
+      name="description"
+      content="Aplica Technologies is a Microsoft Cloud Solutions Provider (CSP) founded in 2015. 40+ Dynamics consultants delivering Dynamics 365 ERP, CRM, AI & Copilot, and multi-country e-invoicing across UAE, Saudi Arabia, India, and Malaysia."
+    />
+    <meta name="theme-color" content="#C2410C" />
+    <link rel="canonical" href="https://www.aplicatech.com/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Inter", "system-ui", "-apple-system", "sans-serif"],
+            },
+            colors: {
+              brand: {
+                50: "#FFF7ED",
+                100: "#FFEDD5",
+                200: "#FED7AA",
+                600: "#EA580C",
+                700: "#C2410C",
+                800: "#9A3412",
+                900: "#7C2D12",
+              },
+              charcoal: {
+                950: "#0B0F19",
+                900: "#111827",
+                800: "#1F2937",
+                700: "#374151",
+              },
+            },
+            boxShadow: {
+              soft: "0 10px 30px -12px rgba(17, 24, 39, 0.08)",
+              elevated: "0 20px 50px -16px rgba(17, 24, 39, 0.16)",
+            },
+          },
+        },
+      };
+    </script>
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+
+    <!-- Structured Data: Organization + FAQPage -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "name": "Aplica Technologies",
+            "url": "https://www.aplicatech.com",
+            "foundingDate": "2015",
+            "description": "Microsoft Cloud Solutions Provider (CSP) and Microsoft Dynamics partner specializing in Dynamics 365 Finance & Operations, Business Central, CRM, Microsoft AI & Copilot, Azure Integration, GCC HRMS, and multi-country e-invoicing across UAE, Saudi Arabia, India, and Malaysia.",
+            "email": "sales@aplicatech.com",
+            "areaServed": ["UAE", "Saudi Arabia", "India", "Malaysia", "GCC", "Europe"],
+            "address": [
+              {
+                "@type": "PostalAddress",
+                "streetAddress": "Office No 401, R 308 Building, Bank Street, Khalid Bin Waleed Road, Al Mankool",
+                "addressLocality": "Dubai",
+                "addressCountry": "AE"
+              },
+              {
+                "@type": "PostalAddress",
+                "streetAddress": "9th Avenue, No. 14, 3rd Cross, NS Iyengar Street, Seshadripuram",
+                "addressLocality": "Bengaluru",
+                "postalCode": "560020",
+                "addressCountry": "IN"
+              }
+            ],
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "telephone": "+971-50-4672080",
+                "contactType": "sales",
+                "areaServed": "AE"
+              },
+              {
+                "@type": "ContactPoint",
+                "telephone": "+91-80-23361469",
+                "contactType": "sales",
+                "areaServed": "IN"
+              }
+            ],
+            "knowsAbout": [
+              "Microsoft Dynamics 365 Finance & Operations",
+              "Microsoft Dynamics 365 Business Central",
+              "Microsoft Dynamics 365 Customer Engagement",
+              "Peppol PINT AE E-Invoicing",
+              "ZATCA Phase 2 Fatoora",
+              "India GST IRP & E-Way Bill",
+              "LHDN MyInvois Malaysia",
+              "Microsoft AI & Copilot",
+              "Azure Integration Services",
+              "GCC HRMS & PAYAP"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Does Aplica Technologies support ZATCA Phase 2 and UAE Peppol PINT AE compliance in Dynamics 365?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Aplica provides pre-built Dynamics 365 Finance & Operations and Business Central connectors for Saudi Arabia's Fatoora ZATCA Phase 2 (signed XML, QR codes, pre-submission validation, and archiving) and the UAE's Peppol PINT AE framework (Five-Corner Model, automated ASP exchange, mandatory field validation, and controlled data residency across 15+ UAE implementations). Aplica also supports India GST IRP & E-Way Bill and Malaysia LHDN MyInvois."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the difference between Dynamics 365 Business Central and Finance & Operations (F&O)?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Dynamics 365 Business Central is an agile, all-in-one cloud ERP built for growing and mid-sized businesses covering finance, sales, procurement, inventory, warehousing, projects, and workflow approvals (with full manufacturing and service management on the Premium plan). Dynamics 365 Finance & Operations (F&O) is designed for large, complex, multi-entity enterprises requiring advanced global financials, supply chain orchestration, production, and asset management."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does Aplica build Responsible Microsoft Copilot and custom AI agents for ERP & CRM?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Aplica configures Microsoft Copilot and Azure AI across Dynamics 365, Power Platform, and Microsoft 365—including AI use-case assessments, intelligent document processing with approval routing, and custom agents grounded on ERP and CRM records. Every deployment applies Responsible AI governance to define which data an agent may access and enforce existing user permissions, paired with end-user training."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which GCC countries and statutory reports does Aplica's HRMS / PAYAP payroll cover?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Aplica deploys PAYAP and Dynamics 365 Human Resources for employers across Saudi Arabia, the UAE, Qatar, Bahrain, Oman, and Kuwait. Capabilities include country-specific payroll rules and deductions, monthly pre-payment error checks, WPS files and GOSI statutory reporting, mobile employee self-service, and direct payroll posting to the Dynamics 365 Finance general ledger."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How can we request pricing, license scoping, or implementation timelines?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Pricing, CSP licensing, and implementation timelines depend on your organization's size, target Dynamics 365 modules, and regional compliance requirements. We do not publish generic quotes—submit the consultation form on this page or email sales@aplicatech.com for a tailored proposal and scoping session."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <style>
+      .hero-grid-bg {
+        background-image:
+          linear-gradient(to right, rgba(17, 24, 39, 0.04) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(17, 24, 39, 0.04) 1px, transparent 1px);
+        background-size: 40px 40px;
+      }
+
+      .tab-panel-enter {
+        animation: fadeSlideUp 0.25s ease-out both;
+      }
+
+      @keyframes kenBurns {
+        0% {
+          transform: scale(1) translate3d(0, 0, 0);
+        }
+        100% {
+          transform: scale(1.09) translate3d(-1%, -0.5%, 0);
+        }
+      }
+
+      .ken-burns {
+        animation: kenBurns 24s ease-in-out infinite alternate;
+        will-change: transform;
+      }
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(24px);
+        transition:
+          opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+          transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      .reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .crimson-glow {
+        box-shadow: 0 10px 30px -10px rgba(234, 88, 12, 0.48);
+      }
+
+      .crimson-glow-sm {
+        box-shadow: 0 6px 20px -6px rgba(234, 88, 12, 0.40);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .ken-burns {
+          animation: none;
+        }
+        .reveal {
+          opacity: 1;
+          transform: none;
+          transition: none;
+        }
+      }
+
+      @keyframes fadeSlideUp {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes typingBounce {
+        0%, 80%, 100% {
+          transform: scale(0.7);
+          opacity: 0.4;
+        }
+        40% {
+          transform: scale(1);
+          opacity: 1;
+        }
+      }
+
+      .typing-dot {
+        animation: typingBounce 1.2s infinite ease-in-out both;
+      }
+      .typing-dot:nth-child(2) {
+        animation-delay: 0.16s;
+      }
+      .typing-dot:nth-child(3) {
+        animation-delay: 0.32s;
+      }
+
+      .chat-scroll::-webkit-scrollbar {
+        width: 5px;
+      }
+      .chat-scroll::-webkit-scrollbar-thumb {
+        background: #cbd5e1;
+        border-radius: 9999px;
+      }
+
+      /* Gentle breathing idle animation for the robot */
+      @keyframes botIdle {
+        0%, 100% { transform: translateY(0) rotate(0deg); }
+        50% { transform: translateY(-4px) rotate(1deg); }
+      }
+
+      /* Shaking/wobbling typing animation when AI is generating response */
+      @keyframes botTyping {
+        0%, 100% { transform: translateY(0) scale(1) rotate(0deg); }
+        20% { transform: translateY(-3px) scale(1.02) rotate(-2deg); }
+        40% { transform: translateY(1px) scale(0.98) rotate(2deg); }
+        60% { transform: translateY(-2px) scale(1.01) rotate(-1deg); }
+        80% { transform: translateY(0px) scale(1) rotate(1deg); }
+      }
+
+      .bot-idle {
+        animation: botIdle 3.5s ease-in-out infinite;
+      }
+
+      .bot-thinking {
+        animation: botTyping 0.8s ease-in-out infinite;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .bot-idle,
+        .bot-thinking {
+          animation: none;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="bg-[#FAF8F5] text-stone-900 font-sans antialiased selection:bg-orange-100 selection:text-orange-900">
+    <!-- Skip Link -->
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:rounded-lg focus:bg-charcoal-900 focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-white"
+    >
+      Skip to main content
+    </a>
+
+    <!-- Sticky Navbar -->
+    <header id="site-header" class="sticky top-0 z-40 border-b border-stone-200/80 bg-[#FAF8F5]/90 backdrop-blur-md transition-shadow duration-300">
+      <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+        <!-- Brand Logo -->
+        <a
+          href="#"
+          class="flex items-center gap-2.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-700 rounded-md"
+          aria-label="Aplica Technologies Home"
+        >
+          <span
+            class="flex h-9 w-9 items-center justify-center rounded-lg bg-charcoal-900 text-white shadow-sm"
+            role="img"
+            aria-label="Aplica Technologies emblem"
+          >
+            <svg viewBox="0 0 32 32" class="h-5 w-5" fill="none" aria-hidden="true">
+              <path d="M6 25L15.2 6H18.4L24 25H20.4L19.1 20H12.1L9.6 25H6Z" fill="#FFFFFF" />
+              <path d="M5 24.5C9.5 16.5 18.5 10.5 27 8.5C21 12.2 13 17.5 8.5 24.5H5Z" fill="#EA580C" />
+            </svg>
+          </span>
+          <span class="flex flex-col leading-none">
+            <span class="text-base font-extrabold tracking-tight text-charcoal-900">
+              Aplica <span class="text-brand-700">Technologies</span>
+            </span>
+            <span class="mt-0.5 text-[10px] font-semibold uppercase tracking-widest text-slate-500">
+              Microsoft CSP Partner
+            </span>
+          </span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary navigation" class="hidden items-center gap-7 lg:flex">
+          <a href="#solutions" class="text-sm font-medium text-slate-600 transition hover:text-brand-700">ERP &amp; CRM</a>
+          <a href="#e-invoicing" class="text-sm font-medium text-slate-600 transition hover:text-brand-700">E-Invoicing</a>
+          <a href="#ai-cloud" class="text-sm font-medium text-slate-600 transition hover:text-brand-700">AI &amp; Cloud</a>
+          <a href="#clients" class="text-sm font-medium text-slate-600 transition hover:text-brand-700">Clients</a>
+          <a href="#offices" class="text-sm font-medium text-slate-600 transition hover:text-brand-700">Offices</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="hidden items-center gap-2.5 lg:flex">
+          <button
+            type="button"
+            id="open-leads-modal-btn"
+            class="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-700 transition hover:border-slate-300 hover:bg-slate-100 hover:text-charcoal-900"
+            aria-haspopup="dialog"
+          >
+            <i data-lucide="inbox" class="h-3.5 w-3.5 text-slate-500" aria-hidden="true"></i>
+            <span>Leads Demo</span>
+            <span
+              id="nav-leads-count"
+              class="hidden rounded-full bg-brand-700 px-1.5 py-0.5 text-[10px] font-bold leading-none text-white"
+            >0</span>
+          </button>
+          <a
+            href="#contact"
+            class="inline-flex items-center gap-1.5 rounded-lg bg-gradient-to-r from-orange-700 via-orange-600 to-amber-500 px-4 py-2 text-sm font-semibold text-white shadow-md shadow-orange-600/20 transition-all duration-300 hover:from-orange-800 hover:to-amber-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-600 focus-visible:ring-offset-2"
+          >
+            <span>Book Consultation</span>
+            <i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 text-slate-700 transition hover:bg-slate-50 lg:hidden"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <i data-lucide="menu" class="h-5 w-5" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden border-t border-stone-200 bg-[#FAF8F5] lg:hidden">
+        <nav aria-label="Mobile navigation" class="space-y-1 px-4 py-4">
+          <a href="#solutions" class="mobile-nav-link block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-700">ERP &amp; CRM</a>
+          <a href="#e-invoicing" class="mobile-nav-link block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-700">E-Invoicing</a>
+          <a href="#ai-cloud" class="mobile-nav-link block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-700">AI &amp; Cloud</a>
+          <a href="#clients" class="mobile-nav-link block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-700">Clients</a>
+          <a href="#offices" class="mobile-nav-link block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-700">Offices</a>
+          <div class="mt-3 flex flex-col gap-2 border-t border-slate-100 pt-3">
+            <button
+              type="button"
+              id="open-leads-modal-mobile-btn"
+              class="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-4 py-2.5 text-sm font-semibold text-slate-700"
+            >
+              <i data-lucide="inbox" class="h-4 w-4" aria-hidden="true"></i>
+              <span>Leads Demo</span>
+            </button>
+            <a
+              href="#contact"
+              class="mobile-nav-link inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-orange-700 via-orange-600 to-amber-500 px-4 py-2.5 text-sm font-semibold text-white shadow-md shadow-orange-600/20"
+            >
+              <span>Book Consultation</span>
+              <i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Section (Full-Bleed Cinematic Dark Corporate) -->
+      <section class="relative overflow-hidden bg-stone-950 text-white">
+        <!-- Background Skyline with Slow Ken Burns Zoom -->
+        <div class="pointer-events-none absolute inset-0 overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=80"
+            alt="Modern glass high-rise financial district skyline representing Aplica Technologies enterprise cloud and Dynamics 365 practice"
+            class="ken-burns h-full w-full object-cover object-center"
+            loading="eager"
+          />
+          <div class="absolute inset-0 bg-gradient-to-br from-stone-950/95 via-stone-900/85 to-orange-950/65"></div>
+          <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-stone-950/85 to-transparent"></div>
+        </div>
+
+        <div class="relative mx-auto max-w-7xl px-4 pb-14 pt-14 sm:px-6 lg:px-8 lg:pb-20 lg:pt-20">
+          <div class="grid items-center gap-12 lg:grid-cols-12">
+            <!-- Hero Copy -->
+            <div class="lg:col-span-7">
+              <div class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-xs font-semibold text-white backdrop-blur-md">
+                <span class="h-2 w-2 rounded-full bg-amber-400" aria-hidden="true"></span>
+                <span>Microsoft Cloud Solutions Provider (CSP) &bull; Founded 2015 &bull; GCC &amp; India</span>
+              </div>
+
+              <h1 class="mt-6 text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:leading-[1.12]">
+                Enterprise Microsoft Dynamics 365 &amp; Multi-Country E-Invoicing Compliance
+              </h1>
+
+              <p class="mt-5 max-w-2xl text-lg leading-relaxed text-slate-200">
+                40+ Dynamics consultants and 300+ years of combined experience helping enterprises across UAE, Saudi Arabia, India, and Malaysia modernize ERP, automate tax compliance, and deploy Responsible AI.
+              </p>
+
+              <div class="mt-8 flex flex-wrap items-center gap-3.5">
+                <a
+                  href="#e-invoicing"
+                  class="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-orange-700 via-orange-600 to-amber-500 px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-orange-600/25 transition-all duration-300 hover:-translate-y-0.5 hover:from-orange-800 hover:to-amber-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-stone-950"
+                >
+                  <i data-lucide="file-check-2" class="h-4 w-4" aria-hidden="true"></i>
+                  <span>Explore E-Invoicing</span>
+                </a>
+                <button
+                  type="button"
+                  id="hero-open-chat-btn"
+                  class="inline-flex items-center gap-2 rounded-xl border border-white/25 bg-white/10 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-white/40 hover:bg-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+                >
+                  <i data-lucide="sparkles" class="h-4 w-4 text-amber-300" aria-hidden="true"></i>
+                  <span>Ask Aplica AI Assistant</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Hero Architecture Visual (Glassmorphism) -->
+            <div class="lg:col-span-5">
+              <div
+                class="rounded-2xl border border-white/20 bg-white/10 p-6 text-white shadow-elevated backdrop-blur-md"
+                role="img"
+                aria-label="Illustration of Aplica Technologies Dynamics 365 ERP connecting to UAE, Saudi Arabia, India, and Malaysia tax portals with automated XML/JSON clearance and Responsible AI"
+              >
+                <div class="flex items-center justify-between border-b border-white/15 pb-4">
+                  <div class="flex items-center gap-2.5">
+                    <span class="flex h-9 w-9 items-center justify-center rounded-lg border border-orange-400/30 bg-orange-500/20 text-orange-200">
+                      <i data-lucide="shield-check" class="h-4 w-4" aria-hidden="true"></i>
+                    </span>
+                    <div>
+                      <p class="text-sm font-bold text-white">E-Invoicing Clearance Hub</p>
+                      <p class="text-[11px] font-medium text-slate-300">Dynamics 365 F&amp;O &amp; Business Central</p>
+                    </div>
+                  </div>
+                  <span class="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/30 bg-emerald-500/20 px-2.5 py-1 text-[11px] font-semibold text-emerald-200">
+                    <span class="h-1.5 w-1.5 rounded-full bg-emerald-400" aria-hidden="true"></span>
+                    Audit-Ready
+                  </span>
+                </div>
+
+                <div class="mt-4 grid grid-cols-2 gap-2.5">
+                  <div class="rounded-xl border border-white/15 bg-slate-950/40 p-3.5 transition hover:border-orange-400/40 hover:bg-slate-950/60">
+                    <p class="text-[11px] font-bold uppercase tracking-wider text-amber-300">UAE</p>
+                    <p class="mt-0.5 text-sm font-semibold text-white">Peppol PINT AE</p>
+                    <p class="mt-0.5 text-xs text-slate-300">15+ implementations</p>
+                  </div>
+                  <div class="rounded-xl border border-white/15 bg-slate-950/40 p-3.5 transition hover:border-orange-400/40 hover:bg-slate-950/60">
+                    <p class="text-[11px] font-bold uppercase tracking-wider text-amber-300">Saudi Arabia</p>
+                    <p class="mt-0.5 text-sm font-semibold text-white">ZATCA Phase 2</p>
+                    <p class="mt-0.5 text-xs text-slate-300">Fatoora real-time</p>
+                  </div>
+                  <div class="rounded-xl border border-white/15 bg-slate-950/40 p-3.5 transition hover:border-orange-400/40 hover:bg-slate-950/60">
+                    <p class="text-[11px] font-bold uppercase tracking-wider text-amber-300">India</p>
+                    <p class="mt-0.5 text-sm font-semibold text-white">GST IRP &amp; E-Way</p>
+                    <p class="mt-0.5 text-xs text-slate-300">Instant IRN &amp; QR</p>
+                  </div>
+                  <div class="rounded-xl border border-white/15 bg-slate-950/40 p-3.5 transition hover:border-orange-400/40 hover:bg-slate-950/60">
+                    <p class="text-[11px] font-bold uppercase tracking-wider text-amber-300">Malaysia</p>
+                    <p class="mt-0.5 text-sm font-semibold text-white">LHDN MyInvois</p>
+                    <p class="mt-0.5 text-xs text-slate-300">Validated ledger post</p>
+                  </div>
+                </div>
+
+                <div class="mt-4 flex items-center justify-between rounded-xl border border-white/15 bg-slate-950/70 px-4 py-3 text-white">
+                  <div class="flex items-center gap-2.5">
+                    <i data-lucide="workflow" class="h-4 w-4 text-amber-300" aria-hidden="true"></i>
+                    <span class="text-xs font-medium text-slate-200">XML / JSON &bull; IRN / UUID / QR &bull; Ledger Write-Back</span>
+                  </div>
+                  <i data-lucide="check-circle-2" class="h-4 w-4 shrink-0 text-emerald-400" aria-hidden="true"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Trust Strip with Animated Counters -->
+          <div class="mt-14 grid grid-cols-2 gap-4 rounded-2xl border border-white/15 bg-white/10 p-5 shadow-elevated backdrop-blur-md sm:p-6 lg:grid-cols-4 lg:gap-0 lg:divide-x lg:divide-white/15">
+            <div class="px-2 lg:px-6">
+              <p class="stat-counter text-3xl font-extrabold tracking-tight text-white sm:text-4xl" data-target="40" data-suffix="+">40+</p>
+              <p class="mt-1 text-xs font-semibold uppercase tracking-wider text-slate-300">Consultants</p>
+            </div>
+            <div class="px-2 lg:px-6">
+              <p class="stat-counter text-3xl font-extrabold tracking-tight text-white sm:text-4xl" data-target="300" data-suffix="+">300+</p>
+              <p class="mt-1 text-xs font-semibold uppercase tracking-wider text-slate-300">Years Experience</p>
+            </div>
+            <div class="px-2 lg:px-6">
+              <p class="stat-counter text-3xl font-extrabold tracking-tight text-white sm:text-4xl" data-target="15" data-suffix="+">15+</p>
+              <p class="mt-1 text-xs font-semibold uppercase tracking-wider text-slate-300">UAE E-Invoicing Rollouts</p>
+            </div>
+            <div class="px-2 lg:px-6">
+              <p class="stat-counter text-3xl font-extrabold tracking-tight text-white sm:text-4xl" data-target="4" data-suffix="">4</p>
+              <p class="mt-1 text-xs font-semibold uppercase tracking-wider text-slate-300">Tax Jurisdictions</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Flagship Interactive Multi-Country E-Invoicing Switcher (Crisp White) -->
+      <section id="e-invoicing" class="scroll-mt-20 bg-[#FAF8F5] py-20 lg:py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl">
+            <p class="text-xs font-bold uppercase tracking-widest text-brand-700">Global Tax Compliance &bull; Flagship Practice</p>
+            <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-charcoal-900 sm:text-4xl">
+              Multi-Country E-Invoicing for Dynamics 365
+            </h2>
+            <p class="mt-3 text-base leading-relaxed text-slate-600">
+              Automated, real-time digital invoice clearance directly from Dynamics 365 Finance &amp; Operations and Business Central to government tax portals—with standardized XML/JSON generation, cryptographic stamping, and zero-touch reconciliation.
+            </p>
+          </div>
+
+          <!-- Tabs -->
+          <div
+            role="tablist"
+            aria-label="E-Invoicing countries"
+            class="mt-10 grid grid-cols-1 gap-2 rounded-2xl border border-orange-200/70 bg-[#F3EFEA] p-2 sm:grid-cols-2 lg:grid-cols-4"
+          >
+            <button
+              type="button"
+              role="tab"
+              id="tab-uae"
+              aria-selected="true"
+              aria-controls="einvoice-panel"
+              data-country="uae"
+              class="einvoice-tab flex items-center justify-center gap-2 rounded-xl border border-orange-500/40 bg-gradient-to-r from-orange-700 via-orange-600 to-amber-500 px-4 py-3 text-sm font-semibold text-white shadow-md shadow-orange-600/25 transition-all duration-300"
+            >
+              <i data-lucide="globe-2" class="h-4 w-4" aria-hidden="true"></i>
+              <span>UAE (Peppol PINT AE)</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="tab-ksa"
+              aria-selected="false"
+              aria-controls="einvoice-panel"
+              data-country="ksa"
+              class="einvoice-tab flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 transition hover:bg-white hover:text-charcoal-900"
+            >
+              <i data-lucide="shield-check" class="h-4 w-4" aria-hidden="true"></i>
+              <span>Saudi Arabia (ZATCA Phase 2)</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="tab-india"
+              aria-selected="false"
+              aria-controls="einvoice-panel"
+              data-country="india"
+              class="einvoice-tab flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 transition hover:bg-white hover:text-charcoal-900"
+            >
+              <i data-lucide="receipt" class="h-4 w-4" aria-hidden="true"></i>
+              <span>India (GST IRP &amp; E-Way Bill)</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="tab-malaysia"
+              aria-selected="false"
+              aria-controls="einvoice-panel"
+              data-country="malaysia"
+              class="einvoice-tab flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 transition hover:bg-white hover:text-charcoal-900"
+            >
+              <i data-lucide="badge-check" class="h-4 w-4" aria-hidden="true"></i>
+              <span>Malaysia (LHDN MyInvois)</span>
+            </button>
+          </div>
+
+          <!-- Dynamic Panel -->
+          <div
+            id="einvoice-panel"
+            role="tabpanel"
+            aria-labelledby="tab-uae"
+            class="mt-6 overflow-hidden rounded-2xl border border-orange-200/60 bg-gradient-to-br from-[#FFF7ED] via-[#FAF8F5] to-[#FFEDD5]/80 shadow-soft"
+          >
+            <!-- Rendered dynamically by JS from approved knowledge_base.json data -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Core Microsoft Solutions Grid -->
+      <section id="solutions" class="scroll-mt-20 border-y border-stone-200/80 bg-[#F3EFEA] py-20 lg:py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+            <div class="max-w-2xl">
+              <p class="text-xs font-bold uppercase tracking-widest text-brand-700">Microsoft Ecosystem &amp; Delivery</p>
+              <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-charcoal-900 sm:text-4xl">
+                Core Microsoft Solutions
+              </h2>
+              <p class="mt-3 text-base leading-relaxed text-slate-600">
+                Modern cloud ERP, CRM, AI, Azure middleware, DevOps, and regional payroll—delivered end-to-end by certified Microsoft Dynamics consultants.
+              </p>
+            </div>
+            <a
+              href="#contact"
+              class="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-brand-700 transition hover:text-brand-800"
+            >
+              <span>Request Solution Scoping</span>
+              <i data-lucide="arrow-up-right" class="h-4 w-4" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <!-- 1. F&O -->
+            <article class="group flex flex-col rounded-2xl border border-orange-200/60 bg-gradient-to-br from-[#FFF7ED] via-[#FAF8F5] to-[#FFEDD5]/80 p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-400/70 hover:shadow-lg hover:shadow-orange-500/10">
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-50 text-brand-700 transition group-hover:bg-brand-700 group-hover:text-white">
+                <i data-lucide="building-2" class="h-5 w-5" aria-hidden="true"></i>
+              </div>
+              <p class="mt-5 text-[11px] font-bold uppercase tracking-wider text-brand-700">Enterprise ERP</p>
+              <h3 class="mt-1 text-xl font-bold text-charcoal-900">Dynamics 365 Finance &amp; Operations (F&amp;O)</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-slate-600">
+                Built for large and complex global organizations requiring unified financial, supply chain, and operational control.
+              </p>
+              <ul class="mt-5 space-y-2 border-t border-slate-100 pt-4 text-sm text-slate-700">
+                <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-700" aria-hidden="true"></i><span>Financial management: GL, budgeting &amp; reporting</span></li>
+                <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-700" aria-hidden="true"></i><span>Supply chain: procurement, warehousing &amp; inventory</span></li>
+                <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-700" aria-hidden="true"></i><span>Production, planning, assets &amp; Project Operations</span></li>
+              </ul>
+            </article>
+
+            <!-- 2. Business Central -->
+            <article class="group flex flex-col rounded-2xl border border-orange-200/60 bg-gradient-to-br from-[#FFF7ED] via-[#FAF8F5] to-[#FFEDD5]/80 p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-400/70 hover:shadow-lg hover:shadow-orange-500/10">
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-50 text-brand-700 transition group-hover:bg-brand-700 group-hover:text-white">
+                <i data-lucide="layers" class="h-5 w-5" aria-hidden="true"></i>
+              </div>
+              <p class="mt-5 text-[11px] font-bold uppercase tracking-wider text-brand-700">Mid-Market ERP</p>
+              <h3 class="mt-1 text-xl font-bold text-charcoal-900">Dynamics 365 Business Central (BC)</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-slate-600">
+                An agile, all-in-one cloud ERP connecting finance, sales, inventory, and operations for growing mid-sized businesses.
+              </p>
+              <ul class="mt-5 space-y-2 border-t border-slate-100 pt-4 text-sm text-slate-700">
+                <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-700" aria-hidden="true"></i><span>Finance, fixed assets, projects &amp; financial BI</span></li>
+                <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-700" aria-hidden="true"></i><span>Sales orders, procurement, warehouse &amp; supply planning</span></li>
+                <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-700" aria-hidden="true"></i><span>Manufacturing*, service*, assembly &amp; workflow approvals</span></li>
+              </ul>
+              <p class="mt-3 text-[11px] text-slate-500">*Full manufacturing and service management require the Premium plan.</p>
+            </article>
+
+            <!-- 3. CRM -->
+            <article class="group flex flex-col rounded-2xl border border-orange-200/60 bg-gradient-to-br from-[#FFF7ED] via-[#FAF8F5] to-[#FFEDD5]/80 p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-400/70 hover:shadow-lg hover:shadow-orange-500/10">
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-50 text-brand-700 transition group-hover:bg-brand-700 group-hover:text-white">
+                <i data-lucide="users" class="h-5 w-5" aria-hidden="true"></i>
+              </div>
+              <p class="mt-5 text-[11px] font-bold uppercase tracking-wider text-brand-700">Customer Engagement</p>
+              <h3 class="mt-1 text-xl font-bold text-charcoal-900">Dynamics 365 CRM (Dataverse)</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-slate-600">
+                Dedicated CRM practice built on Microsoft Dataverse to unify sales, service, field operations, and marketing with your ERP.
+              </p>
+              <ul class="mt-5 space-y-2 border-t border-slate-100 pt-4 text-sm text-slate-700">
+                <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-700" aria-hidden="true"></i><span>Sales pipeline, quoting &amp; order-to-payment tracking</span></li>
+                <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-700" aria-hidden="true"></i><span>Omnichannel Customer Service with Copilot assistance</span></li>
+                <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-700" aria-hidden="true"></i><span>Field Service &amp; Customer Insights segmentation</span></li>
+              </ul>
+              <p class="mt-3 text-[11px] font-medium text-slate-500">Clients &amp; projects: Castolin Eutectic, Raven Housing Trust (UK), Foodbuy Campus (US)</p>
+            </article>
+
+            <!-- 4. AI & Copilot -->
+            <article class="group flex flex-col rounded-2xl border border-orange-200/60 bg-gradient-to-br from-[#FFF7ED] via-[#FAF8F5] to-[#FFEDD5]/80 p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-400/70 hover:shadow-lg hover:shadow-orange-500/10">
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-charcoal-900 text-white transition group-hover:bg-brand-700">
+                <i data-lucide="sparkles" class="h-5 w-5" aria-hidden="true"></i>
+              </div>
+              <p class="mt-5 text-[11px] font-bold uppercase tracking-wider text-brand-700">Responsible AI</p>
+              <h3 class="mt-1 text-xl font-bold text-charcoal-900">Microsoft AI &amp; Copilot</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-slate-600">
+                Practical Copilot and Azure AI deployments grounded on enterprise ERP/CRM records while respecting access permissions.
+              </p>
+              <ul class="mt-5 space-y-2 border-t border-slate-100 pt-4 text-sm text-slate-700">
+                <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-700" aria-hidden="true"></i><span>Copilot in Dynamics 365 for finance, supply chain &amp; sales</span></li>
+                <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-700" aria-hidden="true"></i><span>Document processing &amp; custom ERP/CRM agents</span></li>
+                <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-700" aria-hidden="true"></i><span>AI use-case assessment, Responsible AI &amp; training</span></li>
+              </ul>
+            </article>
+
+            <!-- 5. Azure Integration & DevOps -->
+            <article class="group flex flex-col rounded-2xl border border-orange-200/60 bg-gradient-to-br from-[#FFF7ED] via-[#FAF8F5] to-[#FFEDD5]/80 p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-400/70 hover:shadow-lg hover:shadow-orange-500/10">
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-charcoal-900 text-white transition group-hover:bg-brand-700">
+                <i data-lucide="cloud-cog" class="h-5 w-5" aria-hidden="true"></i>
+              </div>
+              <p class="mt-5 text-[11px] font-bold uppercase tracking-wider text-brand-700">Cloud &amp; Engineering</p>
+              <h3 class="mt-1 text-xl font-bold text-charcoal-900">Azure Integration &amp; DevOps</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-slate-600">
+                Event-driven cloud middleware, secure Azure landing zones, and governed ALM release pipelines for Dynamics 365.
+              </p>
+              <ul class="mt-5 space-y-2 border-t border-slate-100 pt-4 text-sm text-slate-700">
+                <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-700" aria-hidden="true"></i><span>Logic Apps, API Management, Service Bus &amp; Data Factory</span></li>
+                <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-700" aria-hidden="true"></i><span>Dual-Write, Azure landing zones, hybrid IT &amp; DR</span></li>
+                <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-700" aria-hidden="true"></i><span>Azure DevOps CI/CD, X++ source control &amp; testing</span></li>
+              </ul>
+            </article>
+
+            <!-- 6. GCC HRMS / PAYAP -->
+            <article class="group flex flex-col rounded-2xl border border-orange-200/60 bg-gradient-to-br from-[#FFF7ED] via-[#FAF8F5] to-[#FFEDD5]/80 p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-400/70 hover:shadow-lg hover:shadow-orange-500/10">
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-charcoal-900 text-white transition group-hover:bg-brand-700">
+                <i data-lucide="user-check" class="h-5 w-5" aria-hidden="true"></i>
+              </div>
+              <p class="mt-5 text-[11px] font-bold uppercase tracking-wider text-brand-700">Regional Payroll &amp; HR</p>
+              <h3 class="mt-1 text-xl font-bold text-charcoal-900">GCC HRMS / PAYAP</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-slate-600">
+                PAYAP and Dynamics 365 Human Resources tailored for employers across Saudi Arabia, UAE, Qatar, Bahrain, Oman, and Kuwait.
+              </p>
+              <ul class="mt-5 space-y-2 border-t border-slate-100 pt-4 text-sm text-slate-700">
+                <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-700" aria-hidden="true"></i><span>Country-specific payroll rules &amp; pre-payment checks</span></li>
+                <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-700" aria-hidden="true"></i><span>WPS files, GOSI reports &amp; statutory compliance</span></li>
+                <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-700" aria-hidden="true"></i><span>Employee self-service &amp; D365 Finance ledger posting</span></li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- AI & Cloud Delivery Strip -->
+          <div class="reveal mt-12 rounded-2xl border border-orange-500/20 bg-gradient-to-br from-stone-900 via-stone-900 to-orange-950/90 p-7 text-white shadow-elevated sm:p-9">
+            <div class="grid gap-8 lg:grid-cols-12 lg:items-center">
+              <div class="lg:col-span-5">
+                <p class="text-xs font-bold uppercase tracking-widest text-brand-200">AI &amp; Cloud Operating Model</p>
+                <h3 class="mt-2 text-2xl font-bold tracking-tight">Built for Long-Term Enterprise Agility</h3>
+                <p class="mt-2 text-sm leading-relaxed text-slate-300">
+                  From Microsoft CSP licensing and tenant governance to Power BI analytics and SLA-backed support, Aplica partners with teams through implementation and beyond go-live.
+                </p>
+              </div>
+              <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:col-span-7">
+                <div class="rounded-xl border border-white/10 bg-white/5 p-4">
+                  <div class="flex items-center gap-2 text-sm font-semibold text-white">
+                    <i data-lucide="flask-conical" class="h-4 w-4 text-brand-200" aria-hidden="true"></i>
+                    <span>Automated Testing</span>
+                  </div>
+                  <p class="mt-1.5 text-xs leading-relaxed text-slate-300">Regression testing for finance, supply chain, and project accounting workflows in Dynamics 365.</p>
+                </div>
+                <div class="rounded-xl border border-white/10 bg-white/5 p-4">
+                  <div class="flex items-center gap-2 text-sm font-semibold text-white">
+                    <i data-lucide="headset" class="h-4 w-4 text-brand-200" aria-hidden="true"></i>
+                    <span>Ongoing Support &amp; AMC</span>
+                  </div>
+                  <p class="mt-1.5 text-xs leading-relaxed text-slate-300">Seamless implementation guidance, SLA-backed post-go-live support, and CSP license renewals.</p>
+                </div>
+                <div class="rounded-xl border border-white/10 bg-white/5 p-4">
+                  <div class="flex items-center gap-2 text-sm font-semibold text-white">
+                    <i data-lucide="key-round" class="h-4 w-4 text-brand-200" aria-hidden="true"></i>
+                    <span>CSP Licensing &amp; Adoption</span>
+                  </div>
+                  <p class="mt-1.5 text-xs leading-relaxed text-slate-300">Role-based licensing, tenant management, Centre of Excellence, and structured change management.</p>
+                </div>
+                <div class="rounded-xl border border-white/10 bg-white/5 p-4">
+                  <div class="flex items-center gap-2 text-sm font-semibold text-white">
+                    <i data-lucide="git-merge" class="h-4 w-4 text-brand-200" aria-hidden="true"></i>
+                    <span>Flexible On-Site + Offshore</span>
+                  </div>
+                  <p class="mt-1.5 text-xs leading-relaxed text-slate-300">Tailored delivery models combining GCC client-site specialists with Bengaluru engineering depth.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dark Slate-900 Showcase: AI & Copilot Banner + Aplica Proprietary IP & Accelerators -->
+      <section id="accelerators" class="scroll-mt-20 bg-gradient-to-br from-stone-950 via-stone-900 to-orange-950/90 py-20 text-white lg:py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <!-- Executive Teamwork Banner -->
+          <div id="ai-cloud" class="scroll-mt-24 reveal relative overflow-hidden rounded-3xl border border-white/15 shadow-elevated">
+            <img
+              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=80"
+              alt="Aplica Technologies Microsoft Dynamics consultants collaborating across Dubai and Bengaluru delivery centers"
+              class="h-64 w-full object-cover object-center sm:h-72 lg:h-80"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-r from-stone-950/95 via-stone-900/80 to-orange-950/65"></div>
+            <div class="absolute inset-0 flex flex-col justify-center p-7 sm:p-10 lg:p-14">
+              <div class="max-w-2xl">
+                <span class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1 text-xs font-semibold text-orange-200 backdrop-blur-md">
+                  <i data-lucide="sparkles" class="h-3.5 w-3.5" aria-hidden="true"></i>
+                  <span>AI, Cloud &amp; Global Delivery</span>
+                </span>
+                <h2 class="mt-4 text-2xl font-extrabold tracking-tight text-white sm:text-3xl lg:text-4xl">
+                  40+ Microsoft Dynamics Consultants across Dubai &amp; Bengaluru
+                </h2>
+                <p class="mt-3 text-sm leading-relaxed text-slate-200 sm:text-base">
+                  Combining GCC client-site leadership with Bengaluru engineering depth—delivering Responsible Microsoft Copilot, Azure Integration, CSP licensing, and SLA-backed post-go-live support.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Proprietary IP Header -->
+          <div class="reveal mt-16 flex flex-col justify-between gap-4 md:flex-row md:items-end">
+            <div class="max-w-3xl">
+              <p class="text-xs font-bold uppercase tracking-widest text-amber-400">Proprietary IP &amp; Accelerators</p>
+              <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+                Aplica Proprietary IP &amp; Accelerators
+              </h2>
+              <p class="mt-3 text-base leading-relaxed text-slate-300">
+                Pre-engineered Dynamics 365 connectors, GCC statutory payroll packs, and automated testing accelerators built to reduce compliance risk and accelerate enterprise delivery.
+              </p>
+            </div>
+            <span class="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-orange-400/30 bg-orange-500/15 px-3.5 py-1.5 text-xs font-semibold text-orange-200">
+              <i data-lucide="cpu" class="h-3.5 w-3.5" aria-hidden="true"></i>
+              <span>Built for Dynamics 365 F&amp;O &amp; BC</span>
+            </span>
+          </div>
+
+          <!-- Dark Accelerator Cards -->
+          <div class="mt-10 grid gap-6 lg:grid-cols-3">
+            <!-- Accelerator 01 -->
+            <article class="reveal group flex flex-col justify-between rounded-2xl border border-white/10 bg-white/5 p-7 backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-400/50 hover:bg-white/[0.08] hover:shadow-xl">
+              <div>
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-xs font-bold uppercase tracking-wider text-amber-400">IP-01 &bull; Tax Compliance</span>
+                  <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-700 text-white shadow-sm crimson-glow-sm">
+                    <i data-lucide="file-check-2" class="h-5 w-5" aria-hidden="true"></i>
+                  </span>
+                </div>
+                <h3 class="mt-5 text-xl font-bold text-white">Multi-Country E-Invoicing Connectors</h3>
+                <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+                  Native Dynamics 365 connectors for automated real-time digital invoice clearance directly to government tax portals with zero-touch ledger reconciliation.
+                </p>
+                <div class="mt-5 flex flex-wrap gap-1.5">
+                  <span class="rounded-md border border-white/15 bg-slate-950/50 px-2 py-0.5 text-[11px] font-semibold text-slate-200">UAE Peppol PINT AE</span>
+                  <span class="rounded-md border border-white/15 bg-slate-950/50 px-2 py-0.5 text-[11px] font-semibold text-slate-200">ZATCA Phase 2</span>
+                  <span class="rounded-md border border-white/15 bg-slate-950/50 px-2 py-0.5 text-[11px] font-semibold text-slate-200">India GST IRP</span>
+                  <span class="rounded-md border border-white/15 bg-slate-950/50 px-2 py-0.5 text-[11px] font-semibold text-slate-200">LHDN MyInvois</span>
+                </div>
+                <ul class="mt-5 space-y-2 border-t border-white/10 pt-4 text-sm text-slate-200">
+                  <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400" aria-hidden="true"></i><span>Standardized XML/JSON &amp; IRN, UUID, QR stamping</span></li>
+                  <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400" aria-hidden="true"></i><span>Pre-submission validation &amp; audit-ready archiving</span></li>
+                </ul>
+              </div>
+              <div class="mt-6 flex items-center justify-between border-t border-white/10 pt-4">
+                <span class="text-xs font-semibold text-slate-400">15+ UAE rollouts</span>
+                <a
+                  href="#contact"
+                  data-prefill-product="E-Invoicing"
+                  class="accelerator-cta inline-flex items-center gap-1 text-xs font-bold text-amber-300 transition hover:text-white"
+                >
+                  <span>Request Connector Demo</span>
+                  <i data-lucide="arrow-right" class="h-3.5 w-3.5" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Accelerator 02 -->
+            <article class="reveal group flex flex-col justify-between rounded-2xl border border-white/10 bg-white/5 p-7 backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-400/50 hover:bg-white/[0.08] hover:shadow-xl">
+              <div>
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-xs font-bold uppercase tracking-wider text-amber-400">IP-02 &bull; Regional HR</span>
+                  <span class="flex h-10 w-10 items-center justify-center rounded-xl border border-white/15 bg-white/10 text-white transition group-hover:border-brand-700 group-hover:bg-brand-700">
+                    <i data-lucide="wallet" class="h-5 w-5" aria-hidden="true"></i>
+                  </span>
+                </div>
+                <h3 class="mt-5 text-xl font-bold text-white">GCC HRMS / PAYAP Payroll</h3>
+                <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+                  Localized payroll and HR automation combining PAYAP with Dynamics 365 Human Resources across Saudi Arabia, UAE, Qatar, Bahrain, Oman, and Kuwait.
+                </p>
+                <div class="mt-5 flex flex-wrap gap-1.5">
+                  <span class="rounded-md border border-white/15 bg-slate-950/50 px-2 py-0.5 text-[11px] font-semibold text-slate-200">WPS Files</span>
+                  <span class="rounded-md border border-white/15 bg-slate-950/50 px-2 py-0.5 text-[11px] font-semibold text-slate-200">GOSI Reports</span>
+                  <span class="rounded-md border border-white/15 bg-slate-950/50 px-2 py-0.5 text-[11px] font-semibold text-slate-200">Employee Self-Service</span>
+                </div>
+                <ul class="mt-5 space-y-2 border-t border-white/10 pt-4 text-sm text-slate-200">
+                  <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400" aria-hidden="true"></i><span>Country-specific pay rules &amp; pre-payment error checks</span></li>
+                  <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400" aria-hidden="true"></i><span>Direct payroll posting to D365 Finance general ledger</span></li>
+                </ul>
+              </div>
+              <div class="mt-6 flex items-center justify-between border-t border-white/10 pt-4">
+                <span class="text-xs font-semibold text-slate-400">6 GCC jurisdictions</span>
+                <a
+                  href="#contact"
+                  data-prefill-product="HRMS"
+                  class="accelerator-cta inline-flex items-center gap-1 text-xs font-bold text-amber-300 transition hover:text-white"
+                >
+                  <span>Explore PAYAP</span>
+                  <i data-lucide="arrow-right" class="h-3.5 w-3.5" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Accelerator 03 -->
+            <article class="reveal group flex flex-col justify-between rounded-2xl border border-white/10 bg-white/5 p-7 backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-400/50 hover:bg-white/[0.08] hover:shadow-xl">
+              <div>
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-xs font-bold uppercase tracking-wider text-amber-400">IP-03 &bull; Quality &amp; ALM</span>
+                  <span class="flex h-10 w-10 items-center justify-center rounded-xl border border-white/15 bg-white/10 text-white transition group-hover:border-brand-700 group-hover:bg-brand-700">
+                    <i data-lucide="flask-conical" class="h-5 w-5" aria-hidden="true"></i>
+                  </span>
+                </div>
+                <h3 class="mt-5 text-xl font-bold text-white">Automated Dynamics 365 Testing</h3>
+                <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+                  Repeatable regression testing integrated into Azure DevOps release pipelines to validate critical ERP processes before every deployment or update.
+                </p>
+                <div class="mt-5 flex flex-wrap gap-1.5">
+                  <span class="rounded-md border border-white/15 bg-slate-950/50 px-2 py-0.5 text-[11px] font-semibold text-slate-200">Finance Workflows</span>
+                  <span class="rounded-md border border-white/15 bg-slate-950/50 px-2 py-0.5 text-[11px] font-semibold text-slate-200">Supply Chain</span>
+                  <span class="rounded-md border border-white/15 bg-slate-950/50 px-2 py-0.5 text-[11px] font-semibold text-slate-200">Project Accounting</span>
+                </div>
+                <ul class="mt-5 space-y-2 border-t border-white/10 pt-4 text-sm text-slate-200">
+                  <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400" aria-hidden="true"></i><span>Catches regressions in CI/CD before production release</span></li>
+                  <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400" aria-hidden="true"></i><span>Full traceability from requirements to test results</span></li>
+                </ul>
+              </div>
+              <div class="mt-6 flex items-center justify-between border-t border-white/10 pt-4">
+                <span class="text-xs font-semibold text-slate-400">Azure DevOps integrated</span>
+                <a
+                  href="#contact"
+                  data-prefill-product="Dynamics 365 F&O"
+                  class="accelerator-cta inline-flex items-center gap-1 text-xs font-bold text-amber-300 transition hover:text-white"
+                >
+                  <span>Discuss Testing Scope</span>
+                  <i data-lucide="arrow-right" class="h-3.5 w-3.5" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Proof & Real Client Testimonials -->
+      <section id="clients" class="scroll-mt-20 bg-[#F3EFEA] py-20 lg:py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl">
+            <p class="text-xs font-bold uppercase tracking-widest text-brand-700">Global Track Record</p>
+            <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-charcoal-900 sm:text-4xl">
+              Trusted Across Industries &amp; Regions
+            </h2>
+            <p class="mt-3 text-base leading-relaxed text-slate-600">
+              Serving India, UAE, Saudi Arabia, Oman, Kuwait, Other GCC, Europe, and Malaysia—plus international CRM and Power Apps engagements in the UK, US, Canada, and Australia.
+            </p>
+          </div>
+
+          <!-- Industry Client Matrix (with background imagery) -->
+          <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            <article class="reveal group relative min-h-[185px] overflow-hidden rounded-2xl border border-slate-200 bg-slate-900 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-brand-700/50 hover:shadow-xl">
+              <img
+                src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80"
+                alt="Automated industrial manufacturing facility representing Aplica Technologies Manufacturing and Energy clients"
+                class="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                loading="lazy"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-900/80 to-slate-950/55"></div>
+              <div class="relative z-10 flex h-full flex-col justify-between p-6">
+                <div class="flex items-center gap-3">
+                  <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-orange-400/30 bg-brand-700/85 text-white backdrop-blur-sm">
+                    <i data-lucide="factory" class="h-4 w-4" aria-hidden="true"></i>
+                  </span>
+                  <h3 class="text-base font-bold text-white">Manufacturing &amp; Energy</h3>
+                </div>
+                <p class="mt-5 text-sm leading-relaxed text-slate-200">
+                  Castolin Eutectic, Bahra Electric, SJS Enterprises, TVS Electronics, Cothas Coffee, Byrne Equipment Rental
+                </p>
+              </div>
+            </article>
+
+            <article class="reveal group relative min-h-[185px] overflow-hidden rounded-2xl border border-slate-200 bg-slate-900 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-brand-700/50 hover:shadow-xl">
+              <img
+                src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80"
+                alt="Modern retail storefront representing Aplica Technologies Trade, Retail and Food and Beverage clients"
+                class="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                loading="lazy"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-900/80 to-slate-950/55"></div>
+              <div class="relative z-10 flex h-full flex-col justify-between p-6">
+                <div class="flex items-center gap-3">
+                  <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-orange-400/30 bg-brand-700/85 text-white backdrop-blur-sm">
+                    <i data-lucide="shopping-bag" class="h-4 w-4" aria-hidden="true"></i>
+                  </span>
+                  <h3 class="text-base font-bold text-white">Trade, Retail &amp; F&amp;B</h3>
+                </div>
+                <p class="mt-5 text-sm leading-relaxed text-slate-200">
+                  Pure Gold, Gourmet Gulf, LALS Group
+                </p>
+              </div>
+            </article>
+
+            <article class="reveal group relative min-h-[185px] overflow-hidden rounded-2xl border border-slate-200 bg-slate-900 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-brand-700/50 hover:shadow-xl">
+              <img
+                src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=80"
+                alt="Contemporary high-rise buildings representing Aplica Technologies Real Estate and Rental clients"
+                class="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                loading="lazy"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-900/80 to-slate-950/55"></div>
+              <div class="relative z-10 flex h-full flex-col justify-between p-6">
+                <div class="flex items-center gap-3">
+                  <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-orange-400/30 bg-brand-700/85 text-white backdrop-blur-sm">
+                    <i data-lucide="building" class="h-4 w-4" aria-hidden="true"></i>
+                  </span>
+                  <h3 class="text-base font-bold text-white">Real Estate &amp; Rental</h3>
+                </div>
+                <p class="mt-5 text-sm leading-relaxed text-slate-200">
+                  Seven Tides International, RAK Properties, AWJ Holding
+                </p>
+              </div>
+            </article>
+
+            <article class="reveal group relative min-h-[185px] overflow-hidden rounded-2xl border border-slate-200 bg-slate-900 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-brand-700/50 hover:shadow-xl">
+              <img
+                src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80"
+                alt="Digital media and connected technology workspace representing Aplica Technologies Telecom and Media clients"
+                class="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                loading="lazy"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-900/80 to-slate-950/55"></div>
+              <div class="relative z-10 flex h-full flex-col justify-between p-6">
+                <div class="flex items-center gap-3">
+                  <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-orange-400/30 bg-brand-700/85 text-white backdrop-blur-sm">
+                    <i data-lucide="radio-tower" class="h-4 w-4" aria-hidden="true"></i>
+                  </span>
+                  <h3 class="text-base font-bold text-white">Telecom &amp; Media</h3>
+                </div>
+                <p class="mt-5 text-sm leading-relaxed text-slate-200">
+                  Dentsu Aegis Network, VerSe Innovation
+                </p>
+              </div>
+            </article>
+
+            <article class="reveal group relative min-h-[185px] overflow-hidden rounded-2xl border border-slate-200 bg-slate-900 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-brand-700/50 hover:shadow-xl">
+              <img
+                src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80"
+                alt="Global supply chain warehouse representing Aplica Technologies Logistics and Engineering clients"
+                class="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                loading="lazy"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-900/80 to-slate-950/55"></div>
+              <div class="relative z-10 flex h-full flex-col justify-between p-6">
+                <div class="flex items-center gap-3">
+                  <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-orange-400/30 bg-brand-700/85 text-white backdrop-blur-sm">
+                    <i data-lucide="truck" class="h-4 w-4" aria-hidden="true"></i>
+                  </span>
+                  <h3 class="text-base font-bold text-white">Logistics &amp; Engineering</h3>
+                </div>
+                <p class="mt-5 text-sm leading-relaxed text-slate-200">
+                  Maxx Logistics, Albaddad Holding
+                </p>
+              </div>
+            </article>
+
+            <article class="reveal group relative min-h-[185px] overflow-hidden rounded-2xl border border-slate-200 bg-slate-900 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-brand-700/50 hover:shadow-xl">
+              <img
+                src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80"
+                alt="Modern corporate office interior representing Aplica Technologies Services and Institutions clients"
+                class="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                loading="lazy"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-900/80 to-slate-950/55"></div>
+              <div class="relative z-10 flex h-full flex-col justify-between p-6">
+                <div class="flex items-center gap-3">
+                  <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-orange-400/30 bg-brand-700/85 text-white backdrop-blur-sm">
+                    <i data-lucide="landmark" class="h-4 w-4" aria-hidden="true"></i>
+                  </span>
+                  <h3 class="text-base font-bold text-white">Services &amp; Institutions</h3>
+                </div>
+                <p class="mt-5 text-sm leading-relaxed text-slate-200">
+                  Mindlance, LabourNet, IIHS, BASREC, NDSC
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- International App/CRM Projects Strip -->
+          <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 rounded-xl border border-orange-200/60 bg-gradient-to-r from-[#FFF7ED] via-[#FAF8F5] to-[#FFEDD5]/70 px-5 py-3.5 text-xs font-medium text-stone-700">
+            <span class="font-bold uppercase tracking-wider text-charcoal-900">International Projects:</span>
+            <span>Raven Housing Trust <span class="text-slate-400">(UK &bull; CRM &amp; Analytics)</span></span>
+            <span>Foodbuy Campus <span class="text-slate-400">(US &bull; CRM)</span></span>
+            <span>iJudicate <span class="text-slate-400">(Canada &bull; Power Apps)</span></span>
+            <span>MoreDent <span class="text-slate-400">(Australia &bull; Customer Service)</span></span>
+          </div>
+
+          <!-- 3 Verified Testimonials -->
+          <div class="mt-14">
+            <div class="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
+              <h3 class="text-2xl font-bold tracking-tight text-charcoal-900">What Our Clients Say</h3>
+              <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500">
+                <i data-lucide="badge-check" class="h-4 w-4 text-brand-700" aria-hidden="true"></i>
+                Verified client testimonials from aplicatech.com
+              </span>
+            </div>
+
+            <div class="mt-6 grid gap-6 lg:grid-cols-3">
+              <figure class="flex flex-col justify-between rounded-2xl border border-orange-200/60 bg-gradient-to-br from-[#FFF7ED] via-[#FAF8F5] to-[#FFEDD5]/80 p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-400/70 hover:shadow-lg hover:shadow-orange-500/10">
+                <div>
+                  <i data-lucide="quote" class="h-6 w-6 text-brand-200" aria-hidden="true"></i>
+                  <blockquote class="mt-3 text-sm leading-relaxed text-slate-700">
+                    “Aplica Technologies proved knowledgeable, flexible, nimble, and responsive throughout our RFP process, deployment, and post-go-live support.”
+                  </blockquote>
+                </div>
+                <figcaption class="mt-6 border-t border-slate-100 pt-4">
+                  <p class="text-sm font-bold text-charcoal-900">Amit Chandra</p>
+                  <p class="text-xs font-medium text-slate-500">CTO, IIHS</p>
+                </figcaption>
+              </figure>
+
+              <figure class="flex flex-col justify-between rounded-2xl border border-orange-200/60 bg-gradient-to-br from-[#FFF7ED] via-[#FAF8F5] to-[#FFEDD5]/80 p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-400/70 hover:shadow-lg hover:shadow-orange-500/10">
+                <div>
+                  <i data-lucide="quote" class="h-6 w-6 text-brand-200" aria-hidden="true"></i>
+                  <blockquote class="mt-3 text-sm leading-relaxed text-slate-700">
+                    “After nearly five years of working together, I gladly recommend Aplica Technologies for their deep ERP expertise and dependable partnership.”
+                  </blockquote>
+                </div>
+                <figcaption class="mt-6 border-t border-slate-100 pt-4">
+                  <p class="text-sm font-bold text-charcoal-900">Mohammed Shariff</p>
+                  <p class="text-xs font-medium text-slate-500">ERP Project Manager, Seven Tides Limited</p>
+                </figcaption>
+              </figure>
+
+              <figure class="flex flex-col justify-between rounded-2xl border border-orange-200/60 bg-gradient-to-br from-[#FFF7ED] via-[#FAF8F5] to-[#FFEDD5]/80 p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-400/70 hover:shadow-lg hover:shadow-orange-500/10">
+                <div>
+                  <i data-lucide="quote" class="h-6 w-6 text-brand-200" aria-hidden="true"></i>
+                  <blockquote class="mt-3 text-sm leading-relaxed text-slate-700">
+                    “My sincere thanks to Mr. Vasanth and the Aplica team for more than three years of exceptional collaboration and consistent support.”
+                  </blockquote>
+                </div>
+                <figcaption class="mt-6 border-t border-slate-100 pt-4">
+                  <p class="text-sm font-bold text-charcoal-900">Mohammad Asrawi</p>
+                  <p class="text-xs font-medium text-slate-500">Senior Manager, IT, AWJ Holding</p>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Numbered Homepage FAQ Accordion (backed by FAQPage JSON-LD) -->
+      <section id="faq" class="scroll-mt-20 border-t border-stone-200/80 bg-[#FAF8F5] py-20 lg:py-24">
+        <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <p class="text-xs font-bold uppercase tracking-widest text-brand-700">Frequently Asked Questions</p>
+            <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-charcoal-900 sm:text-4xl">
+              Clear Answers on Compliance, ERP &amp; AI
+            </h2>
+            <p class="mt-3 text-base leading-relaxed text-slate-600">
+              Straightforward guidance on ZATCA Phase 2, Peppol PINT AE, choosing between Business Central and F&amp;O, and deploying Responsible Microsoft Copilot agents.
+            </p>
+          </div>
+
+          <div class="mt-10 divide-y divide-orange-200/60 overflow-hidden rounded-2xl border border-orange-200/60 bg-gradient-to-br from-[#FFF7ED] via-[#FAF8F5] to-[#FFEDD5]/80 shadow-soft" id="faq-accordion">
+            <!-- FAQ 01 -->
+            <div class="faq-item">
+              <button
+                type="button"
+                class="faq-trigger flex w-full items-center justify-between gap-4 px-6 py-5 text-left transition hover:bg-orange-100/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-brand-700"
+                aria-expanded="true"
+                aria-controls="faq-answer-1"
+              >
+                <span class="flex items-start gap-4">
+                  <span class="mt-0.5 font-mono text-sm font-extrabold text-brand-700">01</span>
+                  <span class="text-base font-bold text-charcoal-900">Does Aplica Technologies support ZATCA Phase 2 and UAE Peppol PINT AE compliance in Dynamics 365?</span>
+                </span>
+                <span class="faq-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-charcoal-900 transition-transform duration-200 rotate-180">
+                  <i data-lucide="chevron-down" class="h-4 w-4" aria-hidden="true"></i>
+                </span>
+              </button>
+              <div id="faq-answer-1" class="faq-panel px-6 pb-6 pl-[3.75rem] text-sm leading-relaxed text-slate-600">
+                Yes. Aplica provides pre-built Dynamics 365 Finance &amp; Operations and Business Central connectors for Saudi Arabia's Fatoora ZATCA Phase 2 (signed XML, QR codes, pre-submission validation, and archiving) and the UAE's Peppol PINT AE framework (Five-Corner Model, automated ASP exchange, mandatory field validation, and controlled data residency across 15+ UAE implementations). Aplica also supports India GST IRP &amp; E-Way Bill and Malaysia LHDN MyInvois.
+              </div>
+            </div>
+
+            <!-- FAQ 02 -->
+            <div class="faq-item">
+              <button
+                type="button"
+                class="faq-trigger flex w-full items-center justify-between gap-4 px-6 py-5 text-left transition hover:bg-orange-100/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-brand-700"
+                aria-expanded="false"
+                aria-controls="faq-answer-2"
+              >
+                <span class="flex items-start gap-4">
+                  <span class="mt-0.5 font-mono text-sm font-extrabold text-brand-700">02</span>
+                  <span class="text-base font-bold text-charcoal-900">What is the difference between Dynamics 365 Business Central and Finance &amp; Operations (F&amp;O)?</span>
+                </span>
+                <span class="faq-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-charcoal-900 transition-transform duration-200">
+                  <i data-lucide="chevron-down" class="h-4 w-4" aria-hidden="true"></i>
+                </span>
+              </button>
+              <div id="faq-answer-2" class="faq-panel hidden px-6 pb-6 pl-[3.75rem] text-sm leading-relaxed text-slate-600">
+                Dynamics 365 Business Central is an agile, all-in-one cloud ERP built for growing and mid-sized businesses covering finance, sales, procurement, inventory, warehousing, projects, and workflow approvals (with full manufacturing and service management on the Premium plan). Dynamics 365 Finance &amp; Operations (F&amp;O) is designed for large, complex, multi-entity enterprises requiring advanced global financials, supply chain orchestration, production, and asset management.
+              </div>
+            </div>
+
+            <!-- FAQ 03 -->
+            <div class="faq-item">
+              <button
+                type="button"
+                class="faq-trigger flex w-full items-center justify-between gap-4 px-6 py-5 text-left transition hover:bg-orange-100/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-brand-700"
+                aria-expanded="false"
+                aria-controls="faq-answer-3"
+              >
+                <span class="flex items-start gap-4">
+                  <span class="mt-0.5 font-mono text-sm font-extrabold text-brand-700">03</span>
+                  <span class="text-base font-bold text-charcoal-900">How does Aplica build Responsible Microsoft Copilot and custom AI agents for ERP &amp; CRM?</span>
+                </span>
+                <span class="faq-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-charcoal-900 transition-transform duration-200">
+                  <i data-lucide="chevron-down" class="h-4 w-4" aria-hidden="true"></i>
+                </span>
+              </button>
+              <div id="faq-answer-3" class="faq-panel hidden px-6 pb-6 pl-[3.75rem] text-sm leading-relaxed text-slate-600">
+                Aplica configures Microsoft Copilot and Azure AI across Dynamics 365, Power Platform, and Microsoft 365—including AI use-case assessments, intelligent document processing with approval routing, and custom agents grounded on ERP and CRM records. Every deployment applies Responsible AI governance to define which data an agent may access and enforce existing user permissions, paired with end-user training.
+              </div>
+            </div>
+
+            <!-- FAQ 04 -->
+            <div class="faq-item">
+              <button
+                type="button"
+                class="faq-trigger flex w-full items-center justify-between gap-4 px-6 py-5 text-left transition hover:bg-orange-100/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-brand-700"
+                aria-expanded="false"
+                aria-controls="faq-answer-4"
+              >
+                <span class="flex items-start gap-4">
+                  <span class="mt-0.5 font-mono text-sm font-extrabold text-brand-700">04</span>
+                  <span class="text-base font-bold text-charcoal-900">Which GCC countries and statutory reports does Aplica's HRMS / PAYAP payroll cover?</span>
+                </span>
+                <span class="faq-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-charcoal-900 transition-transform duration-200">
+                  <i data-lucide="chevron-down" class="h-4 w-4" aria-hidden="true"></i>
+                </span>
+              </button>
+              <div id="faq-answer-4" class="faq-panel hidden px-6 pb-6 pl-[3.75rem] text-sm leading-relaxed text-slate-600">
+                Aplica deploys PAYAP and Dynamics 365 Human Resources for employers across Saudi Arabia, the UAE, Qatar, Bahrain, Oman, and Kuwait. Capabilities include country-specific payroll rules and deductions, monthly pre-payment error checks, WPS files and GOSI statutory reporting, mobile employee self-service, and direct payroll posting to the Dynamics 365 Finance general ledger.
+              </div>
+            </div>
+
+            <!-- FAQ 05 -->
+            <div class="faq-item">
+              <button
+                type="button"
+                class="faq-trigger flex w-full items-center justify-between gap-4 px-6 py-5 text-left transition hover:bg-orange-100/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-brand-700"
+                aria-expanded="false"
+                aria-controls="faq-answer-5"
+              >
+                <span class="flex items-start gap-4">
+                  <span class="mt-0.5 font-mono text-sm font-extrabold text-brand-700">05</span>
+                  <span class="text-base font-bold text-charcoal-900">How can we request pricing, license scoping, or implementation timelines?</span>
+                </span>
+                <span class="faq-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-charcoal-900 transition-transform duration-200">
+                  <i data-lucide="chevron-down" class="h-4 w-4" aria-hidden="true"></i>
+                </span>
+              </button>
+              <div id="faq-answer-5" class="faq-panel hidden px-6 pb-6 pl-[3.75rem] text-sm leading-relaxed text-slate-600">
+                Pricing, CSP licensing, and implementation timelines depend on your organization's size, target Dynamics 365 modules, and regional compliance requirements. We do not publish generic quotes—submit the consultation form below or email <a href="mailto:sales@aplicatech.com" class="font-semibold text-brand-700 underline underline-offset-2 hover:text-brand-800">sales@aplicatech.com</a> for a tailored proposal and scoping session.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Smart Lead-Capture & CRM Routing Section (White + Dark Card with Boardroom Photo) -->
+      <section id="contact" class="scroll-mt-20 border-t border-stone-200/80 bg-[#F3EFEA] py-20 lg:py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid gap-10 lg:grid-cols-12 lg:items-stretch">
+            <!-- Left Executive Dark Card with Boardroom Image -->
+            <div class="reveal overflow-hidden rounded-3xl border border-orange-500/20 bg-gradient-to-br from-stone-900 via-stone-900 to-orange-950/90 text-white shadow-elevated lg:col-span-5 flex flex-col">
+              <div class="relative h-56 w-full shrink-0 overflow-hidden sm:h-64">
+                <img
+                  src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
+                  alt="Executive boardroom discussion with enterprise leaders planning a Microsoft Dynamics 365 transformation"
+                  class="h-full w-full object-cover object-center"
+                  loading="lazy"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent"></div>
+                <span class="absolute left-5 top-5 inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-slate-950/60 px-3 py-1 text-[11px] font-semibold text-white backdrop-blur-md">
+                  <span class="h-1.5 w-1.5 rounded-full bg-amber-400" aria-hidden="true"></span>
+                  Smart Lead Routing
+                </span>
+              </div>
+
+              <div class="flex flex-1 flex-col justify-between p-7 sm:p-8">
+                <div>
+                  <h2 class="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
+                    Book a Dynamics 365 Consultation
+                  </h2>
+                  <p class="mt-3 text-sm leading-relaxed text-slate-300">
+                    Tell us your region and target Microsoft solution. Every enquiry is automatically prioritized and routed to the right regional practice desk with simulated Dynamics 365 Sales CRM sync.
+                  </p>
+                </div>
+
+                <div class="mt-7 space-y-3">
+                  <div class="flex items-start gap-3 rounded-xl border border-white/10 bg-white/5 p-4">
+                    <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-brand-700/25 text-amber-300">
+                      <i data-lucide="route" class="h-4 w-4" aria-hidden="true"></i>
+                    </span>
+                    <div>
+                      <p class="text-sm font-bold text-white">Automated Regional Triage</p>
+                      <p class="mt-0.5 text-xs leading-relaxed text-slate-300">
+                        UAE &amp; Saudi Arabia enquiries route to our Dubai desk; India, Malaysia, and global enquiries route to Bengaluru specialists.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-3 rounded-xl border border-white/10 bg-white/5 p-4">
+                    <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-brand-700/25 text-amber-300">
+                      <i data-lucide="zap" class="h-4 w-4" aria-hidden="true"></i>
+                    </span>
+                    <div>
+                      <p class="text-sm font-bold text-white">Mandate-Aware Priority Tagging</p>
+                      <p class="mt-0.5 text-xs leading-relaxed text-slate-300">
+                        E-invoicing compliance and enterprise F&amp;O initiatives are automatically tagged High Priority for faster response.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Form / Confirmation Card -->
+            <div class="reveal lg:col-span-7">
+              <div class="h-full rounded-3xl border border-orange-200/60 bg-gradient-to-br from-[#FFF7ED] via-[#FAF8F5] to-[#FFEDD5]/80 p-6 shadow-soft sm:p-9">
+                <form id="lead-form" class="space-y-5" novalidate>
+                  <div class="grid gap-5 sm:grid-cols-2">
+                    <div>
+                      <label for="lead-name" class="block text-xs font-semibold uppercase tracking-wider text-slate-600">Full Name</label>
+                      <input
+                        type="text"
+                        id="lead-name"
+                        name="name"
+                        required
+                        placeholder="e.g., Tariq Al Mansoor"
+                        class="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-charcoal-900 outline-none transition placeholder:text-slate-400 focus:border-brand-700 focus:ring-2 focus:ring-brand-100"
+                      />
+                    </div>
+                    <div>
+                      <label for="lead-email" class="block text-xs font-semibold uppercase tracking-wider text-slate-600">Work Email</label>
+                      <input
+                        type="email"
+                        id="lead-email"
+                        name="email"
+                        required
+                        placeholder="name@company.com"
+                        class="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-charcoal-900 outline-none transition placeholder:text-slate-400 focus:border-brand-700 focus:ring-2 focus:ring-brand-100"
+                      />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="lead-company" class="block text-xs font-semibold uppercase tracking-wider text-slate-600">Company</label>
+                    <input
+                      type="text"
+                      id="lead-company"
+                      name="company"
+                      required
+                      placeholder="Organization name"
+                      class="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-charcoal-900 outline-none transition placeholder:text-slate-400 focus:border-brand-700 focus:ring-2 focus:ring-brand-100"
+                    />
+                  </div>
+
+                  <div class="grid gap-5 sm:grid-cols-2">
+                    <div>
+                      <label for="lead-region" class="block text-xs font-semibold uppercase tracking-wider text-slate-600">Region</label>
+                      <select
+                        id="lead-region"
+                        name="region"
+                        required
+                        class="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-charcoal-900 outline-none transition focus:border-brand-700 focus:ring-2 focus:ring-brand-100"
+                      >
+                        <option value="UAE">UAE</option>
+                        <option value="Saudi Arabia">Saudi Arabia</option>
+                        <option value="India">India</option>
+                        <option value="Malaysia">Malaysia</option>
+                        <option value="Other">Other</option>
+                      </select>
+                    </div>
+                    <div>
+                      <label for="lead-product" class="block text-xs font-semibold uppercase tracking-wider text-slate-600">Product / Solution</label>
+                      <select
+                        id="lead-product"
+                        name="product"
+                        required
+                        class="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-charcoal-900 outline-none transition focus:border-brand-700 focus:ring-2 focus:ring-brand-100"
+                      >
+                        <option value="E-Invoicing">E-Invoicing</option>
+                        <option value="Dynamics 365 F&O">Dynamics 365 F&amp;O</option>
+                        <option value="Business Central">Business Central</option>
+                        <option value="CRM">CRM</option>
+                        <option value="AI & Copilot">AI &amp; Copilot</option>
+                        <option value="HRMS">HRMS</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="lead-message" class="block text-xs font-semibold uppercase tracking-wider text-slate-600">Project Requirements</label>
+                    <textarea
+                      id="lead-message"
+                      name="message"
+                      rows="3"
+                      required
+                      placeholder="Briefly describe your ERP, CRM, AI, or e-invoicing scope..."
+                      class="mt-1.5 w-full resize-none rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-charcoal-900 outline-none transition placeholder:text-slate-400 focus:border-brand-700 focus:ring-2 focus:ring-brand-100"
+                    ></textarea>
+                  </div>
+
+                  <p id="lead-error" class="hidden rounded-lg bg-brand-50 px-3.5 py-2 text-xs font-semibold text-brand-700" role="alert"></p>
+
+                  <button
+                    type="submit"
+                    id="lead-submit-btn"
+                    class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-orange-700 via-orange-600 to-amber-500 px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-orange-600/20 transition-all duration-300 hover:-translate-y-0.5 hover:from-orange-800 hover:to-amber-600 disabled:cursor-not-allowed disabled:opacity-60"
+                  >
+                    <i data-lucide="send" class="h-4 w-4" aria-hidden="true"></i>
+                    <span>Submit &amp; Auto-Route Enquiry</span>
+                  </button>
+                </form>
+
+                <!-- Confirmation Card -->
+                <div id="lead-confirmation" class="hidden tab-panel-enter" role="status" aria-live="polite">
+                  <div class="flex items-start gap-3.5">
+                    <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700">
+                      <i data-lucide="check-circle-2" class="h-6 w-6" aria-hidden="true"></i>
+                    </span>
+                    <div>
+                      <p class="text-xs font-bold uppercase tracking-wider text-emerald-700">Enquiry Captured &amp; Routed</p>
+                      <h3 class="mt-0.5 text-xl font-bold text-charcoal-900" id="confirm-title">Thank you!</h3>
+                      <p class="mt-1 text-sm text-slate-600" id="confirm-subtitle"></p>
+                    </div>
+                  </div>
+
+                  <div class="mt-6 rounded-xl border border-slate-200 bg-charcoal-900 p-5 text-white">
+                    <p class="text-[10px] font-bold uppercase tracking-widest text-slate-400">
+                      Auto-Generated Dynamics 365 Sales Routing Tag
+                    </p>
+                    <p id="confirm-routing-tag" class="mt-2 font-mono text-sm font-semibold text-brand-200"></p>
+                    <div id="confirm-tags-list" class="mt-4 flex flex-wrap gap-2"></div>
+                  </div>
+
+                  <dl class="mt-5 grid gap-3 rounded-xl border border-slate-200 bg-slate-50 p-4 text-xs sm:grid-cols-2">
+                    <div>
+                      <dt class="font-semibold uppercase tracking-wider text-slate-500">Reference ID</dt>
+                      <dd id="confirm-id" class="mt-0.5 font-mono font-bold text-charcoal-900"></dd>
+                    </div>
+                    <div>
+                      <dt class="font-semibold uppercase tracking-wider text-slate-500">Assigned Office</dt>
+                      <dd id="confirm-office" class="mt-0.5 font-semibold text-charcoal-900"></dd>
+                    </div>
+                  </dl>
+
+                  <div class="mt-6 flex flex-wrap gap-3">
+                    <button
+                      type="button"
+                      id="lead-reset-btn"
+                      class="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-700 transition hover:bg-slate-50"
+                    >
+                      <i data-lucide="plus" class="h-3.5 w-3.5" aria-hidden="true"></i>
+                      <span>Submit Another Enquiry</span>
+                    </button>
+                    <button
+                      type="button"
+                      id="confirm-view-leads-btn"
+                      class="inline-flex items-center gap-1.5 rounded-lg bg-charcoal-900 px-4 py-2 text-xs font-semibold text-white transition hover:bg-charcoal-800"
+                    >
+                      <i data-lucide="inbox" class="h-3.5 w-3.5" aria-hidden="true"></i>
+                      <span>View Live Leads Demo</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Regional Offices Footer -->
+    <footer id="offices" class="scroll-mt-20 bg-stone-950 text-stone-300">
+      <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+        <div class="grid gap-10 lg:grid-cols-12">
+          <!-- Brand Summary -->
+          <div class="lg:col-span-4">
+            <div class="flex items-center gap-2.5">
+              <span
+                class="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-700 text-white"
+                role="img"
+                aria-label="Aplica Technologies footer emblem"
+              >
+                <svg viewBox="0 0 32 32" class="h-5 w-5" fill="none" aria-hidden="true">
+                  <path d="M6 25L15.2 6H18.4L24 25H20.4L19.1 20H12.1L9.6 25H6Z" fill="#FFFFFF" />
+                </svg>
+              </span>
+              <span class="text-lg font-extrabold tracking-tight text-white">Aplica Technologies</span>
+            </div>
+            <p class="mt-4 max-w-xs text-sm leading-relaxed text-slate-400">
+              Microsoft Cloud Solutions Provider (CSP) and Dynamics 365 partner founded in 2015, delivering enterprise ERP, CRM, Responsible AI, and multi-country e-invoicing.
+            </p>
+            <div class="mt-5 space-y-1.5 text-sm">
+              <p class="flex items-center gap-2">
+                <i data-lucide="mail" class="h-4 w-4 text-brand-200" aria-hidden="true"></i>
+                <a href="mailto:sales@aplicatech.com" class="transition hover:text-white">sales@aplicatech.com</a>
+              </p>
+              <p class="flex items-center gap-2">
+                <i data-lucide="mail" class="h-4 w-4 text-slate-500" aria-hidden="true"></i>
+                <a href="mailto:info@aplicatech.com" class="transition hover:text-white">info@aplicatech.com</a>
+              </p>
+              <p class="flex items-center gap-2">
+                <i data-lucide="briefcase" class="h-4 w-4 text-slate-500" aria-hidden="true"></i>
+                <a href="mailto:careers@aplicatech.com" class="transition hover:text-white">careers@aplicatech.com</a>
+              </p>
+            </div>
+          </div>
+
+          <!-- Dubai Office -->
+          <div class="lg:col-span-4">
+            <div class="overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-5 transition-all duration-300 hover:border-orange-400/40">
+              <div class="relative mb-4 h-24 w-full overflow-hidden rounded-xl">
+                <img
+                  src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=75"
+                  alt="Dubai financial district skyline for Aplica Technologies Middle East headquarters"
+                  class="h-full w-full object-cover object-center"
+                  loading="lazy"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/30 to-transparent"></div>
+                <span class="absolute bottom-2 left-3 inline-flex items-center gap-1 rounded-full bg-gradient-to-r from-orange-700 to-amber-600 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">
+                  GCC Hub &bull; UAE
+                </span>
+              </div>
+              <h3 class="text-xs font-bold uppercase tracking-widest text-amber-300">Middle East (Dubai)</h3>
+              <p class="mt-2 text-base font-bold text-white">APLICA Technologies Co LLC</p>
+              <address class="mt-1.5 not-italic text-sm leading-relaxed text-slate-400">
+                Office No 401, R 308 Building, Bank Street,<br />
+                Khalid Bin Waleed Road, Al Mankool,<br />
+                Dubai, UAE
+              </address>
+              <p class="mt-3 flex items-center gap-2 text-sm font-medium text-white">
+                <i data-lucide="phone" class="h-4 w-4 text-amber-300" aria-hidden="true"></i>
+                <a href="tel:+971504672080" class="transition hover:text-amber-300">+971 50 4672080</a>
+              </p>
+            </div>
+          </div>
+
+          <!-- Bengaluru Office -->
+          <div class="lg:col-span-4">
+            <div class="overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-5 transition-all duration-300 hover:border-orange-400/40">
+              <div class="relative mb-4 h-24 w-full overflow-hidden rounded-xl">
+                <img
+                  src="https://images.unsplash.com/photo-1596176530529-78163a4f7af2?auto=format&fit=crop&w=800&q=75"
+                  alt="Bengaluru technology hub skyline for Aplica Technologies India office"
+                  class="h-full w-full object-cover object-center"
+                  loading="lazy"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/30 to-transparent"></div>
+                <span class="absolute bottom-2 left-3 inline-flex items-center gap-1 rounded-full bg-slate-900/90 border border-white/20 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">
+                  Delivery Center &bull; India
+                </span>
+              </div>
+              <h3 class="text-xs font-bold uppercase tracking-widest text-amber-300">India (Bengaluru)</h3>
+              <p class="mt-2 text-base font-bold text-white">APLICA Technologies (India) Pvt Ltd</p>
+              <address class="mt-1.5 not-italic text-sm leading-relaxed text-slate-400">
+                9th Avenue, No. 14, 3rd Cross,<br />
+                NS Iyengar Street, Seshadripuram,<br />
+                Bengaluru - 560020
+              </address>
+              <p class="mt-3 flex items-center gap-2 text-sm font-medium text-white">
+                <i data-lucide="phone" class="h-4 w-4 text-amber-300" aria-hidden="true"></i>
+                <span>
+                  <a href="tel:+918023361469" class="transition hover:text-amber-300">+91 80 23361469</a>
+                  <span class="mx-1 text-slate-600">/</span>
+                  <a href="tel:+919845076008" class="transition hover:text-amber-300">9845076008</a>
+                </span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-8 text-xs text-slate-500 sm:flex-row sm:items-center">
+          <p>&copy; <span id="footer-year">2026</span> Aplica Technologies. All rights reserved.</p>
+          <div class="flex flex-wrap items-center gap-5">
+            <a href="https://www.aplicatech.com" target="_blank" rel="noopener noreferrer" class="transition hover:text-white">www.aplicatech.com</a>
+            <a href="/llms.txt" target="_blank" rel="noopener" class="transition hover:text-white">llms.txt</a>
+            <button type="button" id="footer-leads-btn" class="transition hover:text-white">Leads Demo</button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Live Leads Demo Modal -->
+    <div
+      id="leads-modal"
+      class="fixed inset-0 z-50 hidden items-center justify-center bg-charcoal-950/60 p-4 backdrop-blur-sm"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="leads-modal-title"
+    >
+      <div class="flex max-h-[85vh] w-full max-w-5xl flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-elevated">
+        <div class="flex items-center justify-between border-b border-slate-200 px-6 py-4">
+          <div>
+            <h2 id="leads-modal-title" class="text-lg font-bold text-charcoal-900">Live Leads Demo — CRM Routing Feed</h2>
+            <p class="text-xs text-slate-500">Real-time records captured via <code>POST /api/lead</code> and fetched from <code>GET /api/leads</code>.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button
+              type="button"
+              id="refresh-leads-btn"
+              class="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-700 transition hover:bg-slate-100"
+            >
+              <i data-lucide="refresh-cw" class="h-3.5 w-3.5" aria-hidden="true"></i>
+              <span>Refresh</span>
+            </button>
+            <button
+              type="button"
+              id="close-leads-modal-btn"
+              class="inline-flex h-8 w-8 items-center justify-center rounded-lg text-slate-500 transition hover:bg-slate-100 hover:text-charcoal-900"
+              aria-label="Close leads modal"
+            >
+              <i data-lucide="x" class="h-4 w-4" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-3 gap-3 border-b border-slate-100 bg-slate-50 px-6 py-3 text-xs">
+          <div>
+            <span class="text-slate-500">Total Leads</span>
+            <p id="modal-stat-total" class="text-lg font-extrabold text-charcoal-900">0</p>
+          </div>
+          <div>
+            <span class="text-slate-500">High Priority</span>
+            <p id="modal-stat-high" class="text-lg font-extrabold text-brand-700">0</p>
+          </div>
+          <div>
+            <span class="text-slate-500">GCC Desk</span>
+            <p id="modal-stat-gcc" class="text-lg font-extrabold text-charcoal-900">0</p>
+          </div>
+        </div>
+
+        <div class="chat-scroll flex-1 overflow-auto p-6">
+          <div id="leads-modal-loading" class="hidden py-10 text-center text-sm text-slate-500">
+            Loading captured leads…
+          </div>
+          <div id="leads-modal-empty" class="hidden py-10 text-center">
+            <i data-lucide="inbox" class="mx-auto h-8 w-8 text-slate-300" aria-hidden="true"></i>
+            <p class="mt-2 text-sm font-semibold text-charcoal-900">No leads captured yet</p>
+            <p class="mt-1 text-xs text-slate-500">Submit the consultation form on the page to see live Dynamics 365 Sales routing appear here.</p>
+          </div>
+          <div id="leads-modal-table-wrap" class="hidden overflow-x-auto">
+            <table class="min-w-full divide-y divide-slate-200 text-left text-xs">
+              <thead class="bg-slate-50 text-[11px] font-bold uppercase tracking-wider text-slate-500">
+                <tr>
+                  <th class="px-3 py-2.5">Lead</th>
+                  <th class="px-3 py-2.5">Region &amp; Product</th>
+                  <th class="px-3 py-2.5">Routing Summary</th>
+                  <th class="px-3 py-2.5">Message</th>
+                  <th class="px-3 py-2.5">Captured</th>
+                </tr>
+              </thead>
+              <tbody id="leads-modal-tbody" class="divide-y divide-slate-100 bg-white"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating "Aplica AI Assistant" Widget -->
+    <div id="chat-widget-root">
+      <!-- Chat Panel (Collapsed by Default, Opens Cleanly Beside Robot) -->
+      <section
+        id="chat-panel"
+        class="fixed bottom-5 right-4 z-40 hidden h-[520px] w-[calc(100vw-2rem)] max-w-[390px] flex-col overflow-hidden rounded-2xl border border-orange-200/80 bg-[#FAF8F5] shadow-elevated sm:right-[148px] sm:bottom-6 sm:h-[550px]"
+        role="region"
+        aria-label="Aplica AI Advisor"
+      >
+        <!-- Header with Robot Avatar -->
+        <div class="flex items-center justify-between bg-gradient-to-r from-stone-900 via-stone-800 to-orange-950 px-4 py-3.5 border-b border-orange-500/20 text-white">
+          <div class="flex items-center gap-3">
+            <div class="relative h-11 w-11 shrink-0">
+              <div class="h-11 w-11 overflow-hidden rounded-full border border-orange-400/50 bg-stone-800 shadow-inner">
+                <img id="chat-bot-avatar" src="/static/aplica_bot_image.png" alt="Aplica Bot" class="h-full w-full object-cover object-top scale-125 bot-idle" />
+              </div>
+              <span class="absolute bottom-0 right-0 h-3 w-3 rounded-full border-2 border-stone-900 bg-green-500"></span>
+            </div>
+            <div>
+              <h3 class="font-bold text-base flex items-center gap-1.5 text-white">
+                Aplica AI Advisor
+                <span class="text-[10px] bg-orange-600/30 text-orange-300 px-1.5 py-0.5 rounded border border-orange-500/30">Bot</span>
+              </h3>
+              <p class="text-xs text-orange-200/80">Corporate AI &bull; Grounded RAG</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-1">
+            <button
+              type="button"
+              id="chat-reset-btn"
+              class="inline-flex h-8 w-8 items-center justify-center rounded-lg text-orange-200/80 transition hover:bg-white/10 hover:text-white"
+              title="Reset conversation"
+              aria-label="Reset conversation"
+            >
+              <i data-lucide="rotate-ccw" class="h-4 w-4" aria-hidden="true"></i>
+            </button>
+            <button
+              type="button"
+              id="chat-close-btn"
+              class="inline-flex h-8 w-8 items-center justify-center rounded-lg text-orange-200/80 transition hover:bg-white/10 hover:text-white"
+              aria-label="Close AI advisor"
+            >
+              <i data-lucide="x" class="h-4 w-4" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Messages -->
+        <div id="chat-messages" class="chat-scroll flex-1 space-y-3 overflow-y-auto bg-[#FAF8F5] p-4">
+          <div class="flex flex-col items-start gap-1">
+            <div class="max-w-[90%] rounded-2xl rounded-tl-sm border border-slate-200 bg-white px-3.5 py-2.5 text-xs leading-relaxed text-slate-700 shadow-sm">
+              <p class="font-semibold text-charcoal-900">Welcome to Aplica Technologies.</p>
+              <p class="mt-1">Ask me about Dynamics 365 ERP/CRM, multi-country e-invoicing, AI &amp; Copilot, or our regional offices. Every answer cites its approved source.</p>
+            </div>
+            <span class="inline-flex items-center gap-1 rounded-full bg-slate-200/70 px-2 py-0.5 text-[10px] font-semibold text-slate-600">
+              <i data-lucide="shield" class="h-2.5 w-2.5" aria-hidden="true"></i>
+              Guardrails active
+            </span>
+          </div>
+
+          <!-- Starter Chips -->
+          <div id="chat-starter-chips" class="flex flex-wrap gap-1.5 pt-1">
+            <button
+              type="button"
+              class="starter-chip rounded-full border border-brand-200 bg-white px-3 py-1.5 text-left text-[11px] font-semibold text-brand-700 shadow-sm transition hover:bg-brand-50"
+            >Do you support ZATCA Phase 2?</button>
+            <button
+              type="button"
+              class="starter-chip rounded-full border border-brand-200 bg-white px-3 py-1.5 text-left text-[11px] font-semibold text-brand-700 shadow-sm transition hover:bg-brand-50"
+            >Where is your Bengaluru office?</button>
+            <button
+              type="button"
+              class="starter-chip rounded-full border border-slate-300 bg-white px-3 py-1.5 text-left text-[11px] font-semibold text-charcoal-900 shadow-sm transition hover:bg-slate-100"
+            >What is your pricing for Business Central?</button>
+          </div>
+        </div>
+
+        <!-- Input -->
+        <form id="chat-form" class="border-t border-slate-200 bg-white p-3">
+          <div class="flex items-center gap-2">
+            <label for="chat-input" class="sr-only">Ask Aplica AI Assistant</label>
+            <input
+              type="text"
+              id="chat-input"
+              maxlength="1000"
+              placeholder="Ask about Dynamics 365 or e-invoicing…"
+              autocomplete="off"
+              class="flex-1 rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-xs text-charcoal-900 outline-none transition placeholder:text-slate-400 focus:border-brand-700 focus:bg-white focus:ring-2 focus:ring-brand-100"
+            />
+            <button
+              type="submit"
+              id="chat-send-btn"
+              class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-r from-orange-700 to-amber-600 text-white shadow-md shadow-orange-600/20 transition hover:from-orange-800 hover:to-amber-700 disabled:cursor-not-allowed disabled:opacity-50"
+              aria-label="Send message"
+            >
+              <i data-lucide="send" class="h-4 w-4" aria-hidden="true"></i>
+            </button>
+          </div>
+          <p class="mt-2 text-center text-[10px] text-slate-400">
+            No pricing, timelines, or legal/tax advice quoted. Verified via Aplica KB.
+          </p>
+        </form>
+      </section>
+
+      <!-- Floating Standing Robot Trigger (Always Visible, Bottom-Right Corner) -->
+      <button
+        type="button"
+        id="chat-toggle"
+        class="fixed bottom-5 right-5 z-50 flex flex-col items-end group cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 rounded-2xl"
+        aria-expanded="false"
+        aria-controls="chat-panel"
+      >
+        <img
+          id="mascot-trigger-img"
+          src="/static/aplica_bot_image.png"
+          alt="Aplica AI Bot"
+          class="w-24 h-auto object-contain drop-shadow-2xl bot-idle -mb-2 pointer-events-none transition-transform duration-300 group-hover:scale-105"
+        />
+        <span class="relative flex items-center gap-2 rounded-full bg-gradient-to-r from-orange-700 to-amber-600 px-3.5 py-2 text-white shadow-xl shadow-orange-600/30 border border-amber-300/40 transition-all duration-300 group-hover:-translate-y-0.5 group-hover:from-orange-800 group-hover:to-amber-700">
+          <span class="relative flex h-2.5 w-2.5 shrink-0" aria-hidden="true">
+            <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-400 opacity-80"></span>
+            <span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-green-500 border border-white"></span>
+          </span>
+          <span class="text-xs font-bold tracking-wide whitespace-nowrap">Ask Aplica Bot</span>
+        </span>
+      </button>
+    </div>
+
+    <script>
+      (() => {
+        "use strict";
+
+        // ------------------------------------------------------------------
+        // Approved E-Invoicing Data (aligned strictly to knowledge_base.json)
+        // ------------------------------------------------------------------
+        const EINVOICING_DATA = {
+          uae: {
+            regionBadge: "E-Invoicing Footprint • UAE",
+            title: "Peppol PINT AE Integration",
+            subtitle:
+              "Connects Microsoft Dynamics 365 to the UAE centralized e-invoicing network using a Peppol-ready PINT AE framework.",
+            highlightStat: "15+ UAE Implementations",
+            authorityNote: "Five-Corner Model • Automated ASP Exchange",
+            workflow: [
+              { step: "01", title: "Structured Generation", desc: "Builds PINT AE–compliant XML/JSON directly inside Dynamics 365 F&O or Business Central." },
+              { step: "02", title: "Mandatory Field Check", desc: "Validates required PINT AE invoice schema fields prior to network dispatch." },
+              { step: "03", title: "Five-Corner ASP Exchange", desc: "Automated clearance and routing via accredited service provider (ASP) exchange." },
+              { step: "04", title: "Controlled Residency", desc: "Maintains auditable D365 reporting and status logs with controlled data residency." }
+            ],
+            outcomes: [
+              "Zero missed submissions across legal entities",
+              "100% audit-ready Peppol PINT AE validation",
+              "Seamless reconciliation back into Dynamics 365",
+              "Proven across 15+ UAE enterprise rollouts"
+            ],
+            clients: [
+              "Huda Beauty", "Corodex Trading", "IKK Group", "Proserv", "Hattan",
+              "Geekay", "Wasl", "Geap Group", "Al Ain Forestry", "Grant Thornton",
+              "Zaad Group", "Salayel", "Wilo Group", "Ovarro", "Byrne Rental"
+            ],
+            source: "Aplica Corp 2027 Deck – Peppol PINT AE"
+          },
+          ksa: {
+            regionBadge: "E-Invoicing Footprint • Saudi Arabia (KSA)",
+            title: "Fatoora ZATCA Phase 2 Integration",
+            subtitle:
+              "Connects Microsoft Dynamics 365 directly to Saudi Arabia's Fatoora platform for real-time invoice clearance and reporting.",
+            highlightStat: "ZATCA Phase 2 Ready",
+            authorityNote: "Operated by ZATCA • Fatoora Platform",
+            workflow: [
+              { step: "01", title: "Signed XML Generation", desc: "Generates cryptographically signed XML invoices and QR codes from Dynamics 365." },
+              { step: "02", title: "Pre-Submission Validation", desc: "Checks invoice structure and tax data before transmitting to Fatoora." },
+              { step: "03", title: "Real-Time Clearance", desc: "Submits B2B/B2C documents for instant Fatoora clearance and reporting." },
+              { step: "04", title: "Archive & Status Tracking", desc: "Archives cleared invoices and maintains full response status tracking inside D365." }
+            ],
+            outcomes: [
+              "Automated Fatoora Phase 2 clearance & reporting",
+              "Built-in cryptographic XML signing & QR codes",
+              "Pre-submission validation prevents rejections",
+              "Complete archive trail for tax audits"
+            ],
+            clients: [
+              "Al Rubaiyat", "Draeger Arabia", "Al Jazeera", "Raqtan",
+              "AGS", "ArcelorMittal Arabia", "GGG", "Wilo Group"
+            ],
+            source: "Aplica Corp 2027 Deck – ZATCA Phase 2"
+          },
+          india: {
+            regionBadge: "E-Invoicing Footprint • India",
+            title: "GST IRP & E-Way Bill Integration",
+            subtitle:
+              "Direct real-time integration between Microsoft Dynamics 365 and India's Invoice Registration Portal (IRP).",
+            highlightStat: "Zero Manual Portal Uploads",
+            authorityNote: "GSTN • IRP • E-Way Bill Sync",
+            workflow: [
+              { step: "01", title: "JSON Payload Prep", desc: "Prepares standardized GST e-invoice data directly from Dynamics 365 posting." },
+              { step: "02", title: "Real-Time GSTN Validation", desc: "Validates invoice details against India's Invoice Registration Portal (IRP)." },
+              { step: "03", title: "Instant IRN & QR Code", desc: "Embeds cryptographic IRN and signed QR code straight onto the D365 invoice." },
+              { step: "04", title: "E-Way Bill & GSTR Sync", desc: "Automates E-Way Bill logistics sync and GSTR auto-sync back into finance." }
+            ],
+            outcomes: [
+              "Instant IRN & QR stamping with zero re-entry",
+              "Automated E-Way Bill sync for logistics teams",
+              "GSTR auto-sync eliminates manual portal uploads",
+              "Zero-touch reconciliation in Dynamics 365"
+            ],
+            clients: ["VerSe", "Cothas Coffee", "SJS Enterprises"],
+            source: "Aplica Corp 2027 Deck – India GST IRP"
+          },
+          malaysia: {
+            regionBadge: "E-Invoicing Footprint • Malaysia",
+            title: "LHDN MyInvois Integration",
+            subtitle:
+              "Connects Dynamics 365 to Malaysia's Inland Revenue Board (LHDN), which operates MyInvois, for automated invoice validation.",
+            highlightStat: "LHDN MyInvois Connector",
+            authorityNote: "LHDN operates Malaysia's MyInvois portal",
+            workflow: [
+              { step: "01", title: "Format & TIN Verification", desc: "Checks invoice format and tax identification number (TIN) inside Dynamics 365." },
+              { step: "02", title: "MyInvois Submission", desc: "Transmits structured invoice payloads directly to LHDN's MyInvois platform." },
+              { step: "03", title: "Identifier & QR Retrieval", desc: "Retrieves the official validation identifier and QR code upon approval." },
+              { step: "04", title: "Ledger Posting", desc: "Posts validated invoices and references cleanly back into the Dynamics 365 ledger." }
+            ],
+            outcomes: [
+              "Automated format & TIN checks before submission",
+              "Official validation ID & QR code stored on record",
+              "Validated invoices posted directly to D365 ledger",
+              "Reduced compliance risk with full audit traceability"
+            ],
+            clients: ["Rina Malaysia", "LC Waikiki"],
+            source: "Aplica Corp 2027 Deck – LHDN MyInvois"
+          }
+        };
+
+        // ------------------------------------------------------------------
+        // Utilities
+        // ------------------------------------------------------------------
+        const escapeHtml = (str) =>
+          String(str ?? "")
+            .replace(/&/g, "&amp;")
+            .replace(/</g, "&lt;")
+            .replace(/>/g, "&gt;")
+            .replace(/"/g, "&quot;")
+            .replace(/'/g, "&#39;");
+
+        const refreshIcons = () => {
+          if (window.lucide && typeof window.lucide.createIcons === "function") {
+            window.lucide.createIcons();
+          }
+        };
+
+        // ------------------------------------------------------------------
+        // E-Invoicing Switcher
+        // ------------------------------------------------------------------
+        const einvoicePanel = document.getElementById("einvoice-panel");
+        const tabButtons = Array.from(document.querySelectorAll(".einvoice-tab"));
+
+        function renderEinvoicingTab(key) {
+          const d = EINVOICING_DATA[key];
+          if (!d || !einvoicePanel) return;
+
+          tabButtons.forEach((btn) => {
+            const active = btn.dataset.country === key;
+            btn.setAttribute("aria-selected", String(active));
+            btn.className = active
+              ? "einvoice-tab flex items-center justify-center gap-2 rounded-xl border border-orange-500/40 bg-gradient-to-r from-orange-700 via-orange-600 to-amber-500 px-4 py-3 text-sm font-semibold text-white shadow-md shadow-orange-600/25 transition-all duration-300"
+              : "einvoice-tab flex items-center justify-center gap-2 rounded-xl border border-transparent px-4 py-3 text-sm font-semibold text-slate-700 transition-all duration-300 hover:bg-white hover:text-charcoal-900";
+          });
+
+          einvoicePanel.setAttribute("aria-labelledby", `tab-${key}`);
+          einvoicePanel.innerHTML = `
+            <div class="tab-panel-enter grid lg:grid-cols-12">
+              <!-- Workflow Column -->
+              <div class="p-6 sm:p-8 lg:col-span-7">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-xs font-bold uppercase tracking-widest text-brand-700">${escapeHtml(d.regionBadge)}</span>
+                  <span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-[11px] font-semibold text-slate-600">${escapeHtml(d.authorityNote)}</span>
+                </div>
+                <h3 class="mt-2 text-2xl font-extrabold tracking-tight text-charcoal-900">${escapeHtml(d.title)}</h3>
+                <p class="mt-2 text-sm leading-relaxed text-slate-600">${escapeHtml(d.subtitle)}</p>
+
+                <div class="mt-6 grid gap-3 sm:grid-cols-2">
+                  ${d.workflow
+                    .map(
+                      (w) => `
+                        <div class="rounded-xl border border-orange-200/60 bg-gradient-to-br from-[#FFF7ED] via-[#FAF8F5] to-[#FFEDD5]/80 p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-orange-400/70 hover:shadow-lg hover:shadow-orange-500/10">
+                          <span class="font-mono text-xs font-bold text-brand-700">STEP ${escapeHtml(w.step)}</span>
+                          <p class="mt-1 text-sm font-bold text-charcoal-900">${escapeHtml(w.title)}</p>
+                          <p class="mt-1 text-xs leading-relaxed text-slate-600">${escapeHtml(w.desc)}</p>
+                        </div>
+                      `
+                    )
+                    .join("")}
+                </div>
+              </div>
+
+              <!-- Outcomes & Clients Column -->
+              <div class="flex flex-col justify-between border-t border-orange-200/60 bg-gradient-to-br from-[#F3EFEA] to-[#FFEDD5]/50 p-6 sm:p-8 lg:col-span-5 lg:border-l lg:border-t-0">
+                <div>
+                  <div class="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-orange-700 via-orange-600 to-amber-500 px-3 py-1.5 text-xs font-bold text-white shadow-md shadow-orange-600/20">
+                    <i data-lucide="award" class="h-3.5 w-3.5" aria-hidden="true"></i>
+                    <span>${escapeHtml(d.highlightStat)}</span>
+                  </div>
+
+                  <h4 class="mt-5 text-xs font-bold uppercase tracking-wider text-slate-500">Compliance Outcomes</h4>
+                  <ul class="mt-3 space-y-2.5 text-sm text-charcoal-900">
+                    ${d.outcomes
+                      .map(
+                        (o) => `
+                          <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-brand-700" aria-hidden="true"></i>
+                            <span>${escapeHtml(o)}</span>
+                          </li>
+                        `
+                      )
+                      .join("")}
+                  </ul>
+
+                  <h4 class="mt-6 text-xs font-bold uppercase tracking-wider text-slate-500">Reference Clients</h4>
+                  <div class="mt-3 flex flex-wrap gap-1.5">
+                    ${d.clients
+                      .map(
+                        (c) => `
+                          <span class="rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-semibold text-charcoal-900 shadow-sm">${escapeHtml(c)}</span>
+                        `
+                      )
+                      .join("")}
+                  </div>
+                </div>
+
+                <div class="mt-6 flex items-center justify-between gap-2 border-t border-slate-200 pt-4">
+                  <span class="text-[11px] font-medium text-slate-500">Source: ${escapeHtml(d.source)}</span>
+                  <a href="#contact" class="shrink-0 text-xs font-bold text-brand-700 transition hover:text-brand-800">Plan rollout &rarr;</a>
+                </div>
+              </div>
+            </div>
+          `;
+          refreshIcons();
+        }
+
+        tabButtons.forEach((btn, idx) => {
+          btn.addEventListener("click", () => renderEinvoicingTab(btn.dataset.country));
+          btn.addEventListener("keydown", (e) => {
+            if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+              e.preventDefault();
+              const next = e.key === "ArrowRight" ? (idx + 1) % tabButtons.length : (idx - 1 + tabButtons.length) % tabButtons.length;
+              tabButtons[next].focus();
+              renderEinvoicingTab(tabButtons[next].dataset.country);
+            }
+          });
+        });
+        renderEinvoicingTab("uae");
+
+        // ------------------------------------------------------------------
+        // Mobile Menu
+        // ------------------------------------------------------------------
+        const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+        if (mobileMenuBtn && mobileMenu) {
+          mobileMenuBtn.addEventListener("click", () => {
+            const isOpen = !mobileMenu.classList.contains("hidden");
+            mobileMenu.classList.toggle("hidden", isOpen);
+            mobileMenuBtn.setAttribute("aria-expanded", String(!isOpen));
+          });
+          document.querySelectorAll(".mobile-nav-link").forEach((link) => {
+            link.addEventListener("click", () => {
+              mobileMenu.classList.add("hidden");
+              mobileMenuBtn.setAttribute("aria-expanded", "false");
+            });
+          });
+        }
+
+        // ------------------------------------------------------------------
+        // Lead Capture Form (POST /api/lead)
+        // ------------------------------------------------------------------
+        const leadForm = document.getElementById("lead-form");
+        const leadError = document.getElementById("lead-error");
+        const leadSubmitBtn = document.getElementById("lead-submit-btn");
+        const leadConfirmation = document.getElementById("lead-confirmation");
+
+        function showLeadError(msg) {
+          leadError.textContent = msg;
+          leadError.classList.remove("hidden");
+        }
+
+        leadForm.addEventListener("submit", async (e) => {
+          e.preventDefault();
+          leadError.classList.add("hidden");
+
+          const payload = {
+            name: document.getElementById("lead-name").value.trim(),
+            email: document.getElementById("lead-email").value.trim(),
+            company: document.getElementById("lead-company").value.trim(),
+            region: document.getElementById("lead-region").value,
+            product: document.getElementById("lead-product").value,
+            message: document.getElementById("lead-message").value.trim(),
+          };
+
+          if (!payload.name || !payload.email || !payload.company || !payload.message) {
+            showLeadError("Please complete all required fields before submitting.");
+            return;
+          }
+
+          leadSubmitBtn.disabled = true;
+          const origBtnHtml = leadSubmitBtn.innerHTML;
+          leadSubmitBtn.innerHTML = '<span>Routing Enquiry…</span>';
+
+          try {
+            const res = await fetch("/api/lead", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(payload),
+            });
+            const data = await res.json();
+
+            if (!res.ok) {
+              const detail = Array.isArray(data.detail)
+                ? data.detail.map((d) => d.msg).join(" ")
+                : data.detail || "Unable to submit enquiry. Please check your details.";
+              showLeadError(detail);
+              return;
+            }
+
+            // Populate confirmation card with exact server routing tag
+            document.getElementById("confirm-title").textContent = `Thank you, ${payload.name}.`;
+            document.getElementById("confirm-subtitle").textContent =
+              `Your ${payload.product} enquiry for ${payload.region} has been captured and assigned automatically.`;
+            document.getElementById("confirm-routing-tag").textContent = data.routing.tag_summary;
+            document.getElementById("confirm-id").textContent = data.id;
+            document.getElementById("confirm-office").textContent = data.routing.regional_office;
+
+            const tagsWrap = document.getElementById("confirm-tags-list");
+            tagsWrap.innerHTML = (data.routing.tags || [])
+              .map(
+                (t) =>
+                  `<span class="rounded-full border border-white/15 bg-white/10 px-2.5 py-1 text-[11px] font-medium text-white">${escapeHtml(t)}</span>`
+              )
+              .join("");
+
+            leadForm.classList.add("hidden");
+            leadConfirmation.classList.remove("hidden");
+            refreshIcons();
+            updateLeadsBadge();
+          } catch {
+            showLeadError("Network error submitting your enquiry. Please try again.");
+          } finally {
+            leadSubmitBtn.disabled = false;
+            leadSubmitBtn.innerHTML = origBtnHtml;
+            refreshIcons();
+          }
+        });
+
+        document.getElementById("lead-reset-btn").addEventListener("click", () => {
+          leadForm.reset();
+          leadConfirmation.classList.add("hidden");
+          leadForm.classList.remove("hidden");
+        });
+
+        // ------------------------------------------------------------------
+        // Live Leads Demo Modal (GET /api/leads)
+        // ------------------------------------------------------------------
+        const leadsModal = document.getElementById("leads-modal");
+        const navLeadsBadge = document.getElementById("nav-leads-count");
+
+        async function updateLeadsBadge() {
+          try {
+            const res = await fetch("/api/leads");
+            if (!res.ok) return;
+            const data = await res.json();
+            if (data.count > 0) {
+              navLeadsBadge.textContent = String(data.count);
+              navLeadsBadge.classList.remove("hidden");
+            }
+          } catch {
+            // Silent fail for badge preview
+          }
+        }
+
+        async function fetchAndRenderLeads() {
+          const loading = document.getElementById("leads-modal-loading");
+          const empty = document.getElementById("leads-modal-empty");
+          const tableWrap = document.getElementById("leads-modal-table-wrap");
+          const tbody = document.getElementById("leads-modal-tbody");
+
+          loading.classList.remove("hidden");
+          empty.classList.add("hidden");
+          tableWrap.classList.add("hidden");
+
+          try {
+            const res = await fetch("/api/leads");
+            const data = await res.json();
+            const leads = Array.isArray(data.leads) ? data.leads : [];
+
+            document.getElementById("modal-stat-total").textContent = String(leads.length);
+            document.getElementById("modal-stat-high").textContent = String(
+              leads.filter((l) => l.priority === "High").length
+            );
+            document.getElementById("modal-stat-gcc").textContent = String(
+              leads.filter((l) => String(l.route || "").includes("GCC")).length
+            );
+
+            if (leads.length > 0) {
+              navLeadsBadge.textContent = String(leads.length);
+              navLeadsBadge.classList.remove("hidden");
+            }
+
+            if (leads.length === 0) {
+              empty.classList.remove("hidden");
+              return;
+            }
+
+            tbody.innerHTML = leads
+              .map((l) => {
+                const prioClass =
+                  l.priority === "High"
+                    ? "bg-brand-50 text-brand-700 border-brand-200"
+                    : "bg-slate-100 text-slate-700 border-slate-200";
+                const dt = l.timestamp ? new Date(l.timestamp).toLocaleString() : "—";
+                return `
+                  <tr class="hover:bg-slate-50/70">
+                    <td class="px-3 py-3 align-top">
+                      <p class="font-bold text-charcoal-900">${escapeHtml(l.name)}</p>
+                      <p class="text-[11px] text-slate-500">${escapeHtml(l.company)}</p>
+                      <p class="text-[11px] text-slate-400">${escapeHtml(l.email)}</p>
+                    </td>
+                    <td class="px-3 py-3 align-top">
+                      <span class="inline-block rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-charcoal-900">${escapeHtml(l.region)}</span>
+                      <p class="mt-1 font-medium text-slate-700">${escapeHtml(l.product)}</p>
+                    </td>
+                    <td class="px-3 py-3 align-top">
+                      <span class="inline-block rounded-full border px-2 py-0.5 text-[10px] font-bold ${prioClass}">${escapeHtml(l.priority)}</span>
+                      <p class="mt-1 font-mono text-[11px] text-slate-700">${escapeHtml(l.tag_summary)}</p>
+                    </td>
+                    <td class="max-w-[220px] px-3 py-3 align-top text-slate-600">${escapeHtml(l.message)}</td>
+                    <td class="whitespace-nowrap px-3 py-3 align-top text-[11px] text-slate-500">
+                      <p class="font-mono font-semibold text-charcoal-900">${escapeHtml(l.id)}</p>
+                      <p class="mt-0.5">${escapeHtml(dt)}</p>
+                    </td>
+                  </tr>
+                `;
+              })
+              .join("");
+            tableWrap.classList.remove("hidden");
+          } catch {
+            empty.classList.remove("hidden");
+          } finally {
+            loading.classList.add("hidden");
+            refreshIcons();
+          }
+        }
+
+        function openLeadsModal() {
+          leadsModal.classList.remove("hidden");
+          leadsModal.classList.add("flex");
+          fetchAndRenderLeads();
+        }
+
+        function closeLeadsModal() {
+          leadsModal.classList.add("hidden");
+          leadsModal.classList.remove("flex");
+        }
+
+        document.getElementById("open-leads-modal-btn").addEventListener("click", openLeadsModal);
+        document.getElementById("open-leads-modal-mobile-btn").addEventListener("click", () => {
+          mobileMenu.classList.add("hidden");
+          openLeadsModal();
+        });
+        document.getElementById("confirm-view-leads-btn").addEventListener("click", openLeadsModal);
+        document.getElementById("footer-leads-btn").addEventListener("click", openLeadsModal);
+        document.getElementById("close-leads-modal-btn").addEventListener("click", closeLeadsModal);
+        document.getElementById("refresh-leads-btn").addEventListener("click", fetchAndRenderLeads);
+        leadsModal.addEventListener("click", (e) => {
+          if (e.target === leadsModal) closeLeadsModal();
+        });
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && !leadsModal.classList.contains("hidden")) {
+            closeLeadsModal();
+          }
+        });
+
+        // ------------------------------------------------------------------
+        // Floating Aplica AI Assistant Widget (POST /api/chat)
+        // ------------------------------------------------------------------
+        const chatPanel = document.getElementById("chat-panel");
+        const chatToggleBtn = document.getElementById("chat-toggle");
+        const botAvatar = document.getElementById("chat-bot-avatar");
+        const triggerAvatar = document.getElementById("mascot-trigger-img");
+        const chatCloseBtn = document.getElementById("chat-close-btn");
+        const chatResetBtn = document.getElementById("chat-reset-btn");
+        const chatForm = document.getElementById("chat-form");
+        const chatInput = document.getElementById("chat-input");
+        const chatSendBtn = document.getElementById("chat-send-btn");
+        const chatMessages = document.getElementById("chat-messages");
+        const starterChipsWrap = document.getElementById("chat-starter-chips");
+
+        let chatHistory = [];
+        let chatBusy = false;
+
+        function setChatOpen(open) {
+          chatPanel.classList.toggle("hidden", !open);
+          chatPanel.classList.toggle("flex", open);
+          chatToggleBtn.setAttribute("aria-expanded", String(open));
+          if (open) {
+            setTimeout(() => chatInput.focus(), 80);
+            refreshIcons();
+          }
+        }
+
+        chatToggleBtn.addEventListener("click", () => {
+          setChatOpen(chatPanel.classList.contains("hidden"));
+        });
+        document.getElementById("hero-open-chat-btn").addEventListener("click", () => setChatOpen(true));
+        chatCloseBtn.addEventListener("click", () => setChatOpen(false));
+
+        function formatSafeReply(text) {
+          // Extract [Source: ...] badges cleanly
+          const citations = [];
+          const cleaned = text
+            .replace(/\[Source:\s*([^\]]+)\]/gi, (_, src) => {
+              const trimmed = src.trim();
+              if (trimmed && !citations.includes(trimmed)) citations.push(trimmed);
+              return "";
+            })
+            .trim();
+
+          // Convert safe markdown-lite (**bold** & bullet lines) after escaping HTML
+          const escaped = escapeHtml(cleaned).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+          const lines = escaped.split(/\r?\n/).filter((l) => l.trim().length > 0);
+          let html = "";
+          let inList = false;
+          for (const line of lines) {
+            const bulletMatch = line.match(/^\s*[-*•]\s+(.*)$/);
+            if (bulletMatch) {
+              if (!inList) {
+                html += '<ul class="mt-1.5 list-disc space-y-1 pl-4">';
+                inList = true;
+              }
+              html += `<li>${bulletMatch[1]}</li>`;
+            } else {
+              if (inList) {
+                html += "</ul>";
+                inList = false;
+              }
+              html += `<p class="mt-1 first:mt-0">${line}</p>`;
+            }
+          }
+          if (inList) html += "</ul>";
+          return { html, citations };
+        }
+
+        function appendUserMessage(text) {
+          const wrap = document.createElement("div");
+          wrap.className = "flex justify-end";
+          wrap.innerHTML = `<div class="max-w-[85%] rounded-2xl rounded-tr-sm bg-charcoal-900 px-3.5 py-2.5 text-xs leading-relaxed text-white shadow-sm">${escapeHtml(text)}</div>`;
+          chatMessages.appendChild(wrap);
+          chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        function appendTypingIndicator() {
+          const wrap = document.createElement("div");
+          wrap.id = "chat-typing";
+          wrap.className = "flex items-center gap-1 rounded-2xl rounded-tl-sm border border-slate-200 bg-white px-4 py-3 shadow-sm w-fit";
+          wrap.setAttribute("aria-label", "Assistant is typing");
+          wrap.innerHTML = `
+            <span class="typing-dot h-1.5 w-1.5 rounded-full bg-brand-700"></span>
+            <span class="typing-dot h-1.5 w-1.5 rounded-full bg-brand-700"></span>
+            <span class="typing-dot h-1.5 w-1.5 rounded-full bg-brand-700"></span>
+          `;
+          chatMessages.appendChild(wrap);
+          chatMessages.scrollTop = chatMessages.scrollHeight;
+          return wrap;
+        }
+
+        function appendAssistantMessage(replyText, meta = {}) {
+          const { html, citations } = formatSafeReply(replyText);
+          const wrap = document.createElement("div");
+          wrap.className = "flex flex-col items-start gap-1.5";
+
+          const badges = citations
+            .map(
+              (c) => `
+                <span class="inline-flex items-center gap-1 rounded-full border border-brand-200 bg-brand-50 px-2 py-0.5 text-[10px] font-semibold text-brand-700">
+                  <i data-lucide="book-open" class="h-2.5 w-2.5" aria-hidden="true"></i>
+                  <span>Source: ${escapeHtml(c)}</span>
+                </span>
+              `
+            )
+            .join("");
+
+          let statusBadge = "";
+          if (meta.fallback_reason === "cached") {
+            statusBadge = `<span class="inline-flex items-center gap-1 rounded-full bg-slate-200/80 px-2 py-0.5 text-[10px] font-semibold text-slate-600">Cached</span>`;
+          } else if (meta.fallback) {
+            statusBadge = `<span class="inline-flex items-center gap-1 rounded-full bg-amber-50 border border-amber-200 px-2 py-0.5 text-[10px] font-semibold text-amber-800">KB Fallback</span>`;
+          }
+
+          wrap.innerHTML = `
+            <div class="max-w-[92%] rounded-2xl rounded-tl-sm border border-slate-200 bg-white px-3.5 py-2.5 text-xs leading-relaxed text-slate-700 shadow-sm">${html}</div>
+            ${badges || statusBadge ? `<div class="flex flex-wrap items-center gap-1">${badges}${statusBadge}</div>` : ""}
+          `;
+          chatMessages.appendChild(wrap);
+          chatMessages.scrollTop = chatMessages.scrollHeight;
+          refreshIcons();
+        }
+
+        async function sendChatMessage(rawText) {
+          const text = rawText.trim();
+          if (!text || chatBusy) return;
+
+          chatBusy = true;
+          chatInput.value = "";
+          chatSendBtn.disabled = true;
+          chatInput.disabled = true;
+          if (starterChipsWrap) starterChipsWrap.classList.add("hidden");
+
+          appendUserMessage(text);
+          const typingEl = appendTypingIndicator();
+
+          [botAvatar, triggerAvatar].forEach((el) => {
+            if (el) {
+              el.classList.remove("bot-idle");
+              el.classList.add("bot-thinking");
+            }
+          });
+
+          try {
+            const res = await fetch("/api/chat", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ message: text, history: chatHistory.slice(-6) }),
+            });
+            const data = await res.json();
+            typingEl.remove();
+
+            if (!res.ok) {
+              appendAssistantMessage(
+                "Sorry, I couldn't process that right now. Please use the enquiry form or email sales@aplicatech.com. [Source: Policy]",
+                { fallback: true }
+              );
+              return;
+            }
+
+            appendAssistantMessage(data.reply, {
+              fallback: data.fallback,
+              fallback_reason: data.fallback_reason,
+            });
+            chatHistory.push({ role: "user", content: text });
+            chatHistory.push({ role: "assistant", content: data.reply });
+          } catch {
+            typingEl.remove();
+            appendAssistantMessage(
+              "Connection error reaching Aplica AI Assistant. Please try again or email sales@aplicatech.com. [Source: Policy]",
+              { fallback: true }
+            );
+          } finally {
+            [botAvatar, triggerAvatar].forEach((el) => {
+              if (el) {
+                el.classList.remove("bot-thinking");
+                el.classList.add("bot-idle");
+              }
+            });
+            chatBusy = false;
+            chatSendBtn.disabled = false;
+            chatInput.disabled = false;
+            chatInput.focus();
+          }
+        }
+
+        chatForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          sendChatMessage(chatInput.value);
+        });
+
+        document.querySelectorAll(".starter-chip").forEach((chip) => {
+          chip.addEventListener("click", () => sendChatMessage(chip.textContent));
+        });
+
+        chatResetBtn.addEventListener("click", () => {
+          chatHistory = [];
+          Array.from(chatMessages.children).forEach((el, idx) => {
+            if (idx > 1) el.remove();
+          });
+          if (starterChipsWrap) starterChipsWrap.classList.remove("hidden");
+        });
+
+        // ------------------------------------------------------------------
+        // Accelerator CTAs (pre-select product in consultation form)
+        // ------------------------------------------------------------------
+        document.querySelectorAll(".accelerator-cta").forEach((link) => {
+          link.addEventListener("click", () => {
+            const product = link.dataset.prefillProduct;
+            const select = document.getElementById("lead-product");
+            if (product && select) {
+              select.value = product;
+            }
+          });
+        });
+
+        // ------------------------------------------------------------------
+        // Homepage FAQ Accordion
+        // ------------------------------------------------------------------
+        document.querySelectorAll(".faq-trigger").forEach((trigger) => {
+          trigger.addEventListener("click", () => {
+            const expanded = trigger.getAttribute("aria-expanded") === "true";
+            const panelId = trigger.getAttribute("aria-controls");
+            const panel = panelId ? document.getElementById(panelId) : null;
+            const icon = trigger.querySelector(".faq-icon");
+
+            // Close siblings for a clean accordion feel
+            document.querySelectorAll(".faq-trigger").forEach((other) => {
+              if (other !== trigger) {
+                other.setAttribute("aria-expanded", "false");
+                const otherPanel = document.getElementById(other.getAttribute("aria-controls"));
+                if (otherPanel) otherPanel.classList.add("hidden");
+                const otherIcon = other.querySelector(".faq-icon");
+                if (otherIcon) otherIcon.classList.remove("rotate-180");
+              }
+            });
+
+            trigger.setAttribute("aria-expanded", String(!expanded));
+            if (panel) panel.classList.toggle("hidden", expanded);
+            if (icon) icon.classList.toggle("rotate-180", !expanded);
+          });
+        });
+
+        // ------------------------------------------------------------------
+        // Scroll-Reveal Animations & Animated Stat Counters
+        // ------------------------------------------------------------------
+        const siteHeader = document.getElementById("site-header");
+        window.addEventListener(
+          "scroll",
+          () => {
+            if (!siteHeader) return;
+            siteHeader.classList.toggle("shadow-soft", window.scrollY > 12);
+          },
+          { passive: true }
+        );
+
+        const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        const revealEls = document.querySelectorAll(".reveal");
+        if (!reducedMotion && "IntersectionObserver" in window && revealEls.length) {
+          const revealObserver = new IntersectionObserver(
+            (entries, obs) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("is-visible");
+                  obs.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+          );
+          revealEls.forEach((el) => revealObserver.observe(el));
+        } else {
+          revealEls.forEach((el) => el.classList.add("is-visible"));
+        }
+
+        function animateCounter(el) {
+          const target = Number(el.dataset.target || 0);
+          const suffix = el.dataset.suffix || "";
+          if (!target || reducedMotion) {
+            el.textContent = `${target}${suffix}`;
+            return;
+          }
+          const duration = 1200;
+          const start = performance.now();
+          const tick = (now) => {
+            const progress = Math.min(1, (now - start) / duration);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            el.textContent = `${Math.round(target * eased)}${suffix}`;
+            if (progress < 1) requestAnimationFrame(tick);
+          };
+          requestAnimationFrame(tick);
+        }
+
+        const counters = document.querySelectorAll(".stat-counter");
+        if ("IntersectionObserver" in window && counters.length) {
+          const counterObserver = new IntersectionObserver(
+            (entries, obs) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  animateCounter(entry.target);
+                  obs.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.4 }
+          );
+          counters.forEach((el) => counterObserver.observe(el));
+        }
+
+        // Init
+        updateLeadsBadge();
+        document.getElementById("footer-year").textContent = String(new Date().getFullYear());
+        if (document.readyState === "loading") {
+          document.addEventListener("DOMContentLoaded", refreshIcons);
+        } else {
+          refreshIcons();
+        }
+        window.addEventListener("load", refreshIcons);
+      })();
+    </script>
+  </body>
+</html>
