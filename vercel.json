@@ -1,0 +1,28 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "builds": [
+    {
+      "src": "app.py",
+      "use": "@vercel/python",
+      "config": {
+        "includeFiles": [
+          "knowledge_base.json",
+          "llms.txt",
+          "static/**"
+        ],
+        "excludeFiles": [
+          "*.pptx",
+          "leads.json",
+          "rate_limit_state.json",
+          ".env*"
+        ]
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "app.py"
+    }
+  ]
+}

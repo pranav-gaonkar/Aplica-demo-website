@@ -28,13 +28,17 @@ from pydantic import BaseModel, Field, field_validator
 # Paths, environment & logging
 # ---------------------------------------------------------------------------
 BASE_DIR = Path(__file__).resolve().parent
+IS_VERCEL = bool(os.getenv("VERCEL"))
+RUNTIME_DIR = Path("/tmp") if IS_VERCEL else BASE_DIR
+
 STATIC_DIR = BASE_DIR / "static"
 KB_PATH = BASE_DIR / "knowledge_base.json"
-LEADS_PATH = BASE_DIR / "leads.json"
-RATE_STATE_PATH = BASE_DIR / "rate_limit_state.json"
+LEADS_PATH = RUNTIME_DIR / "leads.json"
+RATE_STATE_PATH = RUNTIME_DIR / "rate_limit_state.json"
 LLMS_TXT_PATH = BASE_DIR / "llms.txt"
 
-STATIC_DIR.mkdir(parents=True, exist_ok=True)
+if not STATIC_DIR.exists():
+    STATIC_DIR.mkdir(parents=True, exist_ok=True)
 load_dotenv(BASE_DIR / ".env")
 
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
@@ -129,22 +133,25 @@ class QuotaGuard:
             logger.warning("Failed to load rate limit state (%s); starting fresh.", exc)
 
     def _save_state_unlocked(self) -> None:
-        self.state_path.parent.mkdir(parents=True, exist_ok=True)
-        payload = {
-            "day_key": self._day_key,
-            "daily_count": self._daily_count,
-            "minute_requests": list(self._minute_requests),
-            "minute_tokens": [list(pair) for pair in self._minute_tokens],
-        }
-        fd, tmp_name = tempfile.mkstemp(dir=str(self.state_path.parent), suffix=".tmp")
         try:
-            with os.fdopen(fd, "w", encoding="utf-8") as tmp_file:
-                json.dump(payload, tmp_file)
-            os.replace(tmp_name, self.state_path)
-        except Exception:
-            if os.path.exists(tmp_name):
-                os.unlink(tmp_name)
-            raise
+            self.state_path.parent.mkdir(parents=True, exist_ok=True)
+            payload = {
+                "day_key": self._day_key,
+                "daily_count": self._daily_count,
+                "minute_requests": list(self._minute_requests),
+                "minute_tokens": [list(pair) for pair in self._minute_tokens],
+            }
+            fd, tmp_name = tempfile.mkstemp(dir=str(self.state_path.parent), suffix=".tmp")
+            try:
+                with os.fdopen(fd, "w", encoding="utf-8") as tmp_file:
+                    json.dump(payload, tmp_file)
+                os.replace(tmp_name, self.state_path)
+            except Exception:
+                if os.path.exists(tmp_name):
+                    os.unlink(tmp_name)
+                raise
+        except OSError as exc:
+            logger.warning("Could not persist rate limit state (%s); continuing in memory.", exc)
 
     @staticmethod
     def estimate_tokens(text: str) -> int:
